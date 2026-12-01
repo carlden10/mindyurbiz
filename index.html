@@ -233,7 +233,7 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
         <button class="nav-dd-btn" id="dd-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="dd-panel">Offerings <span class="caret" aria-hidden="true">▾</span></button>
         <div class="nav-dd-panel" id="dd-panel" role="menu">
           <a href="#/scorecard" data-nav="scorecard" role="menuitem"><span class="dd-t">Biz Check / Scorecard</span><span class="dd-d">Free · 2 minutes · names your #1 leak</span></a>
-          <a href="#/work" data-nav="work" role="menuitem"><span class="dd-t">Work with “THE BIZ”</span><span class="dd-d">Four ways in — one-to-one with “THE BIZ”</span></a>
+          <a href="#/work" data-nav="work" role="menuitem"><span class="dd-t">Work with “THE BIZ”</span><span class="dd-d">Fix My Leaks · Deal Review · Launch Plan · Full Biz Audit</span></a>
           <a href="#/book" data-nav="book" role="menuitem"><span class="dd-t">Consult with “THE BIZ”</span><span class="dd-d">free, quick assessment</span></a>
           <a href="#/partner" data-nav="partner" role="menuitem"><span class="dd-t">Partner with “THE BIZ”</span><span class="dd-d">Your brand in front of 450K+ people</span></a>
           <a href="#/book" data-nav="book" data-segment="booking" role="menuitem"><span class="dd-t">Book “THE BIZ”</span><span class="dd-d">Guest, speaker or host — podcasts, stages &amp; events</span></a>
@@ -289,7 +289,7 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
       </div>
       <div class="bite3d-grid">
         <a class="bite3d" href="#/scorecard"><span class="bev"><span class="face"><span class="bite-main"><h3>Find your biz leak</h3><p>9 quick questions. We name the #1 spot your biz loses money.</p></span><span class="go"><span>2 minute assessment</span><i>→</i></span></span></span></a>
-        <a class="bite3d" href="#/work"><span class="bev"><span class="face"><span class="bite-main"><h3>Fix your biz</h3><p>Work with “THE BIZ” one-on-one.</p></span><span class="go"><span>Find out how</span><i>→</i></span></span></span></a>
+        <div class="bite3d bite3d--fix"><span class="bev"><span class="face face--fix"><a class="fix-head" href="#/work"><span class="bite-main"><h3>Fix your biz</h3><p>Work with “THE BIZ” one-on-one. Four ways in — pick your fix:</p></span><span class="go"><span>Find out how</span><i>→</i></span></a><div class="fix-grid" role="list" aria-label="What's inside Fix your biz"><a class="fix-item" href="#/work" data-goto-offer="scorecard" role="listitem"><span class="fix-item-name">Fix My Leaks</span><span class="fix-item-desc">Your leaks, ranked by money</span><span class="fix-item-arrow" aria-hidden="true">→</span></a><a class="fix-item" href="#/work" data-goto-offer="deal" role="listitem"><span class="fix-item-name">Deal Review</span><span class="fix-item-desc">A straight yes or no on a deal</span><span class="fix-item-arrow" aria-hidden="true">→</span></a><a class="fix-item" href="#/work" data-goto-offer="gtm" role="listitem"><span class="fix-item-name">Launch Plan</span><span class="fix-item-desc">From idea to paying customers</span><span class="fix-item-arrow" aria-hidden="true">→</span></a><a class="fix-item" href="#/work" data-goto-offer="audit" role="listitem"><span class="fix-item-name">Full Biz Audit</span><span class="fix-item-desc">The whole biz, checked end to end</span><span class="fix-item-arrow" aria-hidden="true">→</span></a></div></span></span></div>
         <a class="bite3d" href="#/book"><span class="bev"><span class="face"><span class="bite-main"><h3>Consult with “THE BIZ”</h3><p>Only need consulting? Talk to “THE BIZ” one-to-one.</p></span><span class="go"><span>Free, quick assessment</span><i>→</i></span></span></span></a>
         <a class="bite3d" href="#/partner"><span class="bev"><span class="face"><span class="bite-main"><h3>Partner with “THE BIZ”</h3><p>Your brand in front of 450K+ people who trust him.</p></span><span class="go"><span>Let’s work together</span><i>→</i></span></span></span></a>
         <a class="bite3d" href="#/book" data-segment="booking"><span class="bev"><span class="face"><span class="bite-main"><h3>Book “THE BIZ”</h3><p>Podcasts, stages, panels &amp; radio — book him as a guest, speaker or host.</p></span><span class="go"><span>Guest · Speaker · Host</span><i>→</i></span></span></span></a>
@@ -706,6 +706,25 @@ footer::after{content:"";position:absolute;inset:0;background:linear-gradient(10
 .bite3d .go{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:4px;text-align:right;position:relative;z-index:1}
 .bite3d .go span{font-size:14px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:rgba(20,19,16,.78);text-shadow:0 1px 0 rgba(255,246,218,.5)}
 .bite3d .go i{font-style:normal;font-size:33px;line-height:1;color:var(--paper)}
+/* Fix your biz — expanded bar: the four ways in, named on the homepage itself, no click needed to discover them. One blended gold surface throughout — soft translucent tiles, no divider lines or separated sections. */
+.bite3d--fix .face--fix{flex-direction:column;align-items:stretch;gap:22px}
+.fix-head{display:flex;align-items:center;gap:20px;text-decoration:none;color:inherit;position:relative;z-index:1}
+.fix-head .bite-main{flex:1;min-width:0}
+.fix-head .go{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:4px;text-align:right}
+.fix-head .go span{font-size:14px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:rgba(20,19,16,.78);text-shadow:0 1px 0 rgba(255,246,218,.5)}
+.fix-head .go i{font-style:normal;font-size:33px;line-height:1;color:var(--paper)}
+.fix-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:relative;z-index:1}
+.fix-item{position:relative;display:block;text-decoration:none;border-radius:14px;padding:15px 40px 13px 16px;background:rgba(255,250,224,.30);box-shadow:inset 0 1px 0 rgba(255,254,240,.55);transition:background .2s}
+.fix-item:hover,.fix-item:focus-visible{background:rgba(255,250,224,.58)}
+.fix-item:focus-visible{outline:2px solid #141310;outline-offset:2px}
+.fix-item-name{display:block;font-family:var(--disp);font-weight:700;font-size:18px;line-height:1.2;letter-spacing:-.01em;color:var(--paper);text-shadow:0 1px 0 rgba(255,250,224,.45)}
+.fix-item-desc{display:block;margin-top:3px;font-size:13.5px;line-height:1.45;font-weight:600;color:var(--muted)}
+.fix-item-arrow{position:absolute;right:15px;top:50%;transform:translateY(-50%);font-size:19px;line-height:1;color:var(--paper)}
+@media(max-width:640px){
+  .fix-grid{grid-template-columns:1fr}
+  .fix-head{flex-direction:column;align-items:flex-start;gap:12px}
+  .fix-head .go{flex-direction:row;align-items:center;gap:12px;text-align:left}
+}
 @media(max-width:640px){
   .bite3d .face{flex-direction:column;align-items:flex-start;gap:12px;padding:24px 28px 22px}
   .bite3d .go{flex-direction:row;align-items:center;gap:12px;text-align:left}
@@ -1120,6 +1139,17 @@ document.querySelectorAll('.offer-tab').forEach(function(tab){
 document.querySelectorAll('[data-segment]').forEach(function(a){
   a.addEventListener('click',function(){
     var seg=document.getElementById('f-segment'); if(seg)seg.value=a.getAttribute('data-segment');
+  });
+});
+/* homepage Fix your biz tiles: land on the Work page with that way in already open */
+document.querySelectorAll('[data-goto-offer]').forEach(function(a){
+  a.addEventListener('click',function(){
+    var key=a.getAttribute('data-goto-offer');
+    setTimeout(function(){
+      var tab=document.querySelector('.offer-tab[data-offer="'+key+'"]');
+      if(tab&&!tab.classList.contains('active'))tab.click();
+      else if(tab){var shell=document.querySelector('.offer-shell');if(shell)shell.scrollIntoView({behavior:'smooth',block:'start'});}
+    },80);
   });
 });
 
