@@ -69,7 +69,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
 <style>
 :root{
-  --bg:#b8862f; --bg-2:#a17624; --panel:#c29435; --panel-2:#a87c2a;
+  --bg:#caa02e; --bg-2:#b28c26; --panel:#d9b445; --panel-2:#bd982f;
   --paper:#141310; --paper-2:#221e14; --muted:#382d0c; --faint:#473811;
   --gold:#141310; --gold-b:#141310; --gold-soft:rgba(20,19,16,.09);
   --line:rgba(20,19,16,.24); --line-soft:rgba(20,19,16,.13);
@@ -150,10 +150,10 @@ header{position:sticky;top:0;z-index:70;background:rgba(184,134,47,.94);backdrop
 @media(max-width:900px){.burger{display:block}.nav-links{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg-2);flex-direction:column;align-items:stretch;padding:10px 20px 18px;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.nav-links a{border-bottom:1px solid var(--line-soft);padding:14px 0}.nav-cta{border:1px solid var(--line-gold)!important;text-align:center;margin-top:10px}}
 
 /* hero — black gallery, one signature gold sweep */
-.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#e6c168 0%,#d9ad4e 45%,#cfa53f 100%)}
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#f0d678 0%,#e2bd4c 45%,#d4af37 100%)}
 .hero::before{content:"BIZ";position:absolute;right:-.06em;top:50%;transform:translateY(-54%);font-family:var(--disp);font-weight:800;font-size:clamp(300px,44vw,620px);line-height:1;letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1px rgba(20,19,16,.16);pointer-events:none;user-select:none}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.22) 50%,transparent 58%);transform:translateX(-120%);animation:sweep 4.2s ease-in-out infinite;pointer-events:none}
-@keyframes sweep{0%{transform:translateX(-130%)}45%,100%{transform:translateX(130%)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.22) 50%,transparent 58%);transform:translateX(-120%);animation:sweep 2.4s ease-in-out infinite;pointer-events:none}
+@keyframes sweep{0%{transform:translateX(-130%)}55%,100%{transform:translateX(130%)}}
 @media(prefers-reduced-motion:reduce){.hero::after{animation:none;transform:none;opacity:0}}
 .hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(36px,5vw,72px);align-items:center;padding:clamp(48px,5vw,76px) 0 clamp(36px,4vw,48px)}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
@@ -270,7 +270,6 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
         <figure class="portrait">
           <div class="ring"><img src="assets/asset-2.webp" alt="Portrait of “THE BIZ”, host of Mind Your Biz, in full colour" fetchpriority="high" /></div>
           <figcaption><span>“THE BIZ”</span></figcaption>
-          <div class="hero-logo"><img src="assets/asset-1.png" alt="Mind Your Biz logo — gold lettering with a lightbulb" loading="lazy" /></div>
         </figure>
       </div>
       <div class="wrap stats" aria-label="Track record">
@@ -285,13 +284,13 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
     <div class="wrap bites">
       <span class="wm wm-bites" aria-hidden="true">BITE</span>
       <div class="bites-head">
-        <p class="kicker">Don’t read the whole site</p>
+        <p class="kicker">Browse the site.... or pick one bite</p>
         <h2>Pick <em>one</em> bite.</h2>
       </div>
       <div class="bite-grid">
         <a class="bite" href="#/scorecard"><span class="tag">Free bite</span><h3>Find your biz leak</h3><p>9 quick questions. We name the #1 spot your biz loses money.</p><span class="go"><span>2 minute assessment</span><i>→</i></span></a>
-        <a class="bite" href="#/work"><span class="tag">Paid bite</span><h3>Fix your biz</h3><p>Work with “THE BIZ” one-to-one. He finds it, you fix it — in order.</p><span class="go"><span>See the ways in</span><i>→</i></span></a>
-        <a class="bite" href="#/partner"><span class="tag">Brand bite</span><h3>Partner with “THE BIZ”</h3><p>Your brand in front of 450K people who trust him.</p><span class="go"><span>See the rates</span><i>→</i></span></a>
+        <a class="bite" href="#/work"><span class="tag">Paid bite</span><h3>Fix your biz</h3><p>Work with “THE BIZ” one-to-one. He finds it, you fix it — in order.</p><span class="go"><span>Find out how</span><i>→</i></span></a>
+        <a class="bite" href="#/partner"><span class="tag">Brand bite</span><h3>Partner with “THE BIZ”</h3><p>Your brand in front of 450K people who trust him.</p><span class="go"><span>Let’s work</span><i>→</i></span></a>
       </div>
     </div>
 
@@ -510,8 +509,8 @@ footer::before{content:"BIZ";position:absolute;right:-.05em;bottom:-.3em;font-fa
 /* ===== outlined-type texture · readability · 24k metallic pass ===== */
 :root{--muted:#241a02;--faint:#33270a;--gold-ink:#eec25e}
 /* polished gold depth across the whole page — no flat matte */
-body{background:linear-gradient(180deg,#dcb356 0%,#d3a444 45%,#cfa53f 100%)}
-header{background:linear-gradient(180deg,rgba(238,199,106,.96),rgba(196,148,53,.96));box-shadow:inset 0 1px 0 rgba(255,246,218,.65),inset 0 -1px 0 rgba(90,60,0,.25)}
+body{background:linear-gradient(180deg,#ecd06a 0%,#dfba45 45%,#d3ab33 100%)}
+header{background:linear-gradient(180deg,rgba(242,214,120,.96),rgba(212,171,55,.96));box-shadow:inset 0 1px 0 rgba(255,246,218,.65),inset 0 -1px 0 rgba(90,60,0,.25)}
 .hero::after{background:linear-gradient(105deg,transparent 40%,rgba(255,248,225,.38) 50%,transparent 60%)}
 /* glossy black buttons, bright gold type */
 .btn{background:linear-gradient(180deg,#3b392f 0%,#1c1b16 55%,#0a0a08 100%);color:var(--gold-ink);box-shadow:inset 0 1px 0 rgba(255,226,160,.35),0 10px 24px rgba(80,55,0,.28)}
@@ -523,11 +522,11 @@ header{background:linear-gradient(180deg,rgba(238,199,106,.96),rgba(196,148,53,.
 .nav-cta{background:linear-gradient(180deg,#3b392f,#141310 60%,#000);color:var(--gold-ink)!important;box-shadow:inset 0 1px 0 rgba(255,226,160,.35)}
 ::selection{background:#141310;color:var(--gold-ink)}
 /* polished-metal gold panels with a lit top edge */
-.bite,.wizard,.form-card,.offer-shell,.steps-row>div,.facts>div,.vet,.pod-box{background:linear-gradient(163deg,#dcb356 0%,#c79a38 52%,#a87c2a 100%);box-shadow:inset 0 1px 0 rgba(255,246,218,.6),inset 0 -16px 30px rgba(90,60,0,.16),0 16px 38px rgba(101,74,0,.28)}
-.bite:hover{background:linear-gradient(163deg,#e5c268 0%,#d0a33e 52%,#b0822a 100%)}
+.bite,.wizard,.form-card,.offer-shell,.steps-row>div,.facts>div,.vet,.pod-box{background:linear-gradient(163deg,#ecd06a 0%,#dbb63f 52%,#b28c26 100%);box-shadow:inset 0 1px 0 rgba(255,246,218,.6),inset 0 -16px 30px rgba(90,60,0,.16),0 16px 38px rgba(101,74,0,.28)}
+.bite:hover{background:linear-gradient(163deg,#f2d678 0%,#e3c04a 52%,#bb952c 100%)}
 .cta-band,.bundle{background:linear-gradient(150deg,rgba(255,240,200,.38),rgba(20,19,16,.05) 55%,rgba(90,60,0,.15)),var(--gold-soft);box-shadow:inset 0 1px 0 rgba(255,246,218,.55),0 14px 34px rgba(101,74,0,.22)}
 .offer-tab.active{background:rgba(255,240,200,.38)}
-.nav-dd-panel{background:linear-gradient(165deg,#dcb356,#bd8c30 60%,#a87c2a);box-shadow:inset 0 1px 0 rgba(255,246,218,.6),var(--shadow)}
+.nav-dd-panel{background:linear-gradient(165deg,#ecd06a,#d9b23c 60%,#b28c26);box-shadow:inset 0 1px 0 rgba(255,246,218,.6),var(--shadow)}
 footer{background:radial-gradient(900px 340px at 12% -10%,rgba(238,194,94,.16),transparent 60%),#141310}
 .ig-rail{background:linear-gradient(160deg,#3b392f,#141310 60%,#000);color:var(--gold-ink);box-shadow:inset 0 1px 0 rgba(255,226,160,.3),0 10px 30px rgba(101,74,0,.35)}
 .ig-rail svg{stroke:var(--gold-ink)}
@@ -553,8 +552,6 @@ footer{background:radial-gradient(900px 340px at 12% -10%,rgba(238,194,94,.16),t
 .brand-logo{display:flex;background:none;border:0;border-radius:0;padding:0;box-shadow:none}
 .brand-logo img{height:40px;width:auto;filter:drop-shadow(0 3px 8px rgba(59,42,0,.30))}
 .brand-txt{display:flex;flex-direction:column}
-.hero-logo{margin:26px auto 0;width:min(290px,80vw);background:none;border:0;border-radius:0;padding:0;box-shadow:none}
-.hero-logo img{width:100%;height:auto;border:0;border-radius:0;box-shadow:none;filter:drop-shadow(0 10px 22px rgba(59,42,0,.35))}
 /* sizzle reel — hosted on the site, plays in the browser */
 .reel-wrap{padding-bottom:clamp(48px,5vw,68px)}
 .reel-head{margin-bottom:20px}
@@ -710,7 +707,7 @@ legend .qn{font-size:12px}
         </article>
 
         <article class="offer-panel" data-panel="audit">
-          <p class="mono-l">Success Without BS · The full check</p>
+          <p class="mono-l">“Success Without BS” · The full check</p>
           <h3>Name what nobody inside will.</h3>
           <p class="for">For any established biz that is stuck, sliding, or carrying a problem nobody will name.</p>
           <ul><li>Fixed-fee check across offer, numbers, people &amp; operations</li><li>The honest read: what’s broken vs. what’s just loud</li><li>A fix plan in plain English — first move made obvious</li></ul>
@@ -834,7 +831,7 @@ legend .qn{font-size:12px}
         <div class="ways">
           <article class="way" id="ask"><div><h3>Ask “THE BIZ” — <em>free</em></h3><p>Send a selfie video with your question. Picked questions get a free 5–10 minute consultation on the podcast.</p><details><summary>What can I ask about? +</summary><ul><li>Investing &amp; buying a biz</li><li>Starting or scaling</li><li>Career moves &amp; big purchases</li><li>Partnerships &amp; disputes</li></ul></details></div><a class="btn btn-sm" href="mailto:thebiz@mindyourbiz.biz?subject=Ask%20%E2%80%9CTHE%20BIZ%E2%80%9D%20%E2%80%94%20video%20question">Send a question</a></article>
           <article class="way" id="book"><div><h3>Book “THE BIZ” to speak</h3><p>Speaker, host or guest — colleges, seminars, events, podcasts and radio. Remote or NYC-area in person.</p><details><summary>Signature talks +</summary><ul><li>Keynote: “From $0 to $50M: The E-Commerce Story No One Tells You”</li><li>Workshop: “Find Your Top 3 Growth Leaks in 30 Minutes”</li></ul></details></div><a class="btn btn-sm" href="mailto:thebiz@mindyourbiz.biz?subject=Book%20%E2%80%9CTHE%20BIZ%E2%80%9D%20%E2%80%94%20speaking%20%2F%20guest%20inquiry">Book “THE BIZ”</a></article>
-          <article class="way" id="advertise"><div><h3>Partner with “THE BIZ”</h3><p>Brand partnerships, from 5-second spots to host-read segments — in front of 450K people.</p></div><a class="btn btn-sm" href="#/partner">See the rates</a></article>
+          <article class="way" id="advertise"><div><h3>Partner with “THE BIZ”</h3><p>Brand partnerships, from 5-second spots to host-read segments — in front of 450K people.</p></div><a class="btn btn-sm" href="#/partner">Let's work</a></article>
         </div>
       </div>
 
@@ -858,9 +855,9 @@ legend .qn{font-size:12px}
     <p class="foot-huge">Mind Your <i>Biz</i></p>
     <div class="foot-cols">
       <div><h3>Explore</h3><a href="#/scorecard">Find your biz leak (free)</a><a href="#/work">Work with “THE BIZ”</a><a href="#/partner">Partner with “THE BIZ”</a><a href="#/about">About &amp; FAQ</a><a href="#/book">Contact</a></div>
-      <div class="foot-links"><h3>Links</h3><a href="https://instagram.com/evanthebiz" target="_blank" rel="noopener">Instagram — “THE BIZ”</a><a href="https://www.linkedin.com/in/evan-melandro-308657452/" target="_blank" rel="noopener">LinkedIn — “THE BIZ”</a><a href="https://open.spotify.com/show/27Ph3D6W7KRR07Gb6TR6Oi" target="_blank" rel="noopener">Spotify — Mind Your Biz</a></div>
+      <div class="foot-links"><h3>Links</h3><a href="https://instagram.com/evanthebiz" target="_blank" rel="noopener">Instagram — “THE BIZ”</a><a href="https://www.linkedin.com/in/evan-melandro-308657452/" target="_blank" rel="noopener">LinkedIn — “THE BIZ”</a><a href="https://open.spotify.com/show/27Ph3D6W7KRR07Gb6TR6Oi" target="_blank" rel="noopener">“Mind Your Biz”</a></div>
     </div>
-    <div class="foot-row"><span>© <span id="yr">2026</span> Mind Your Biz · Success Without BS</span><span>mindyourbiz.biz</span></div>
+    <div class="foot-row"><span>© <span id="yr">2026</span> Mind Your Biz · “Success Without BS”</span><span>mindyourbiz.biz</span></div>
   </div>
 </footer>
 
