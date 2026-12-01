@@ -5,19 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
 <title>Mind Your Biz — Fix it with “THE BIZ” | Consulting, Speaking &amp; Partnerships</title>
-<meta name="description" content="Fix your biz with “THE BIZ” — take the free 2-minute Find My Leak check, then pick your fix: an audit of your biz, or quick advising. Step up to Consult with “THE BIZ” for the premium one-on-one consulting, or partner with the Mind Your Biz audience — $50M+ built, 450K+ followers, 1,000+ businesses optimized." />
+<meta name="description" content="Fix your biz with “THE BIZ” — consulting, speaking and brand partnerships. Pick your fix: an audit of your biz, or quick advising. Step up to Consult with “THE BIZ” for the premium one-on-one consulting, or partner with the Mind Your Biz audience — $50M+ built, 450K+ followers, 1,000+ businesses optimized. Score My Biz — the free 2-minute Biz Check." />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://www.mindyourbiz.biz/" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Mind Your Biz" />
 <meta property="og:url" content="https://www.mindyourbiz.biz/" />
 <meta property="og:title" content="Mind Your Biz — Fix it with “THE BIZ”" />
-<meta property="og:description" content="Find your #1 biz leak in 2 minutes, free. Fix your biz two ways — an audit, or quick advising — or step up to the premium one-on-one consulting with “THE BIZ”. $50M+ built, 450K+ audience, 1,000+ businesses optimized." />
+<meta property="og:description" content="Score My Biz — find your #1 biz leak in 2 minutes, free. Fix your biz two ways — an audit, or quick advising — or step up to the premium one-on-one consulting with “THE BIZ”. $50M+ built, 450K+ audience, 1,000+ businesses optimized." />
 <meta property="og:image" content="https://www.mindyourbiz.biz/assets/the-biz-white-gold.webp" />
 <meta property="og:image:alt" content="“THE BIZ”, host of Mind Your Biz" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Mind Your Biz — Fix it with “THE BIZ”" />
-<meta name="twitter:description" content="Find your #1 biz leak in 2 minutes, free. Consulting, speaking and brand partnerships with “THE BIZ” — $50M+ built, 450K+ audience." />
+<meta name="twitter:description" content="Score My Biz — find your #1 biz leak in 2 minutes, free. Consulting, speaking and brand partnerships with “THE BIZ” — $50M+ built, 450K+ audience." />
 <meta name="twitter:image" content="https://www.mindyourbiz.biz/assets/the-biz-white-gold.webp" />
 <meta name="twitter:image:alt" content="“THE BIZ”, host of Mind Your Biz" />
 <link rel="icon" href="data:," />
@@ -108,6 +108,18 @@ p,li{text-wrap:pretty}
 /* views — one page at a time */
 .view{display:none}
 .view.active{display:block}
+
+/* promo bar — Score My Biz treated as a promotion, not the site's purpose: one slim strip, scrolls away */
+.promo-bar{background:#141310;color:#eec25e;position:relative;z-index:60}
+.promo-bar .wrap{display:flex;align-items:center;justify-content:center;gap:10px;padding-top:7px;padding-bottom:7px;min-height:36px}
+.promo-txt{font-size:12.5px;font-weight:700;letter-spacing:.01em;color:rgba(247,242,230,.92);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.promo-txt b{color:#eec25e;font-weight:800}
+.promo-link{flex:none;font-size:12.5px;font-weight:800;color:#eec25e;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.promo-link:hover{color:#f0d678}
+.promo-close{flex:none;background:none;border:0;color:rgba(247,242,230,.65);font-size:16px;line-height:1;cursor:pointer;padding:6px 4px;margin-left:2px}
+.promo-close:hover{color:#eec25e}
+@media(max-width:560px){.promo-txt{font-size:11.5px}.promo-link{font-size:11.5px}.promo-bar .wrap{gap:8px}}
+
 
 /* header */
 header{position:sticky;top:0;z-index:70;background:rgba(184,134,47,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line-soft)}
@@ -234,8 +246,10 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
       <div class="nav-dd" id="nav-dd">
         <button class="nav-dd-btn" id="dd-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="dd-panel">Offerings <span class="caret" aria-hidden="true">▾</span></button>
         <div class="nav-dd-panel" id="dd-panel" role="menu">
-          <a href="#/scorecard" data-nav="scorecard" role="menuitem"><span class="dd-t">Biz Check / Scorecard</span><span class="dd-d">Free · 2 minutes · names your #1 leak</span></a>
-          <a href="#/work" data-nav="work" role="menuitem"><span class="dd-t">Work with “THE BIZ”</span><span class="dd-d">Fix your biz — pick your fix · Launch your biz</span></a>
+          <a href="#/scorecard" data-nav="scorecard" role="menuitem"><span class="dd-t">Score My Biz — Biz Check</span><span class="dd-d">Free · 2 minutes</span></a>
+          <a href="#/work" data-nav="work" data-goto-offer="gtm" role="menuitem"><span class="dd-t">Launch your biz</span><span class="dd-d">From idea to paying customers.</span></a>
+          <a href="#/work" data-nav="work" role="menuitem"><span class="dd-t">Fix your biz</span><span class="dd-d">Auditing, or quick advising — pick your fix.</span></a>
+          <a href="#/work" data-nav="work" data-goto-offer="deal" role="menuitem"><span class="dd-t">“Yes/no” the biz</span><span class="dd-d">A straight yes or no on a deal.</span></a>
           <a href="#/book" data-nav="book" role="menuitem"><span class="dd-t">Consult with “THE BIZ”</span><span class="dd-d">The premium consulting — one-on-one, ongoing</span></a>
           <a href="#/partner" data-nav="partner" role="menuitem"><span class="dd-t">Partner with “THE BIZ”</span><span class="dd-d">Your brand in front of 450K+ people</span></a>
           <a href="#/book" data-nav="book" data-segment="booking" role="menuitem"><span class="dd-t">Book “THE BIZ”</span><span class="dd-d">Guest, speaker or host — podcasts, stages &amp; events</span></a>
@@ -248,8 +262,20 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
   </div>
 </header>
 
-<a class="ig-rail" href="https://instagram.com/evanthebiz" target="_blank" rel="noopener" aria-label="Follow “THE BIZ” on Instagram">
-  <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>“THE BIZ” · 450K+</span>
+<div class="promo-bar" id="promo-bar" role="region" aria-label="Free Score My Biz check">
+  <div class="wrap">
+    <span class="promo-txt"><b>Free Score My Biz</b> — the 2-minute Biz Check</span>
+    <a class="promo-link" href="#/scorecard">Try it free →</a>
+    <button class="promo-close" id="promo-close" type="button" aria-label="Dismiss">×</button>
+  </div>
+</div>
+
+<a class="ig-rail" href="https://instagram.com/evanthebiz" target="_blank" rel="noopener" aria-label="Follow “THE BIZ” on Instagram — 450K+ followers">
+  <span class="ig-rail-badge"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="1.15" fill="currentColor" stroke="none"/></svg></span>
+  <span class="ig-rail-rule" aria-hidden="true"></span>
+  <span class="ig-rail-name">“THE BIZ”</span>
+  <span class="ig-rail-count">450K+</span>
+  <span class="ig-rail-label">Followers</span>
 </a>
 
 <main id="top">
@@ -260,12 +286,12 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
       <div class="wrap hero-grid">
         <div>
           <div class="hero-top"><span class="tagline"><span>Consultant</span><i aria-hidden="true">·</i><span>Speaker</span><i aria-hidden="true">·</i><span>Coach</span><i aria-hidden="true">·</i><span>Podcast&nbsp;Host</span></span></div>
-          <h1>Fix your biz with <strong>“THE&nbsp;BIZ”</strong></h1>
-          <p class="hero-lede">Your biz isn’t <em>broken</em>. It’s <em>leaking</em>.</p>
-          <p class="hero-lines"><span>Find the leak.</span> <span class="g">Fix the leak.</span> <span>Grow your biz.</span></p>
-          <p class="hero-sub"><span class="hero-sub-line">Consulting, speaking and brand partnerships.</span><span class="hero-sub-line">From the producer of <b>$50M+ in revenue</b>.</span><span class="hero-sub-line">Just 2 minutes to find your #1 leak.</span></p>
-          <div class="hero-ctas">
-            <a class="btn btn-gold" href="#/scorecard">Find my leak</a>
+          <h1>Mind your biz with <strong>“THE&nbsp;BIZ”</strong></h1>
+          <p class="hero-lines"><span>Launch it.</span> <span class="g">Fix it.</span> <span>Grow your biz.</span></p>
+          <p class="hero-sub"><span class="hero-sub-line">Consulting, speaking and brand partnerships.</span><span class="hero-sub-line">From the producer of <b>$50M+ in revenue</b>.</span></p>
+          <div class="hero-summary">
+            <p class="kicker">Browse the site.... or pick one bite</p>
+            <div class="hero-summary-p"><span class="hero-summary-line"><a href="#/work" data-goto-offer="gtm">Launch your biz</a> — from idea to paying customers.</span><span class="hero-summary-line"><a href="#/work">Fix your biz</a> — an audit or quick advising, you pick the fix.</span><span class="hero-summary-line"><a href="#/work" data-goto-offer="deal">"Yes/no" the biz</a> — a straight up review of a deal you're considering.</span><span class="hero-summary-line"><a href="#/book">Consult with “THE BIZ”</a> — premium one-on-one guidance.</span><span class="hero-summary-line"><a href="#/partner">Partner with “THE BIZ”</a> — your brand in front of 450K+ people.</span><span class="hero-summary-line"><a href="#/book" data-segment="booking">Book “THE BIZ”</a> — stages, panels &amp; media.</span></div>
           </div>
         </div>
         <figure class="hero-reel">
@@ -285,16 +311,13 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
 
     <div class="wrap bites">
       <span class="wm wm-bites" aria-hidden="true">BITE</span>
-      <div class="bites-head">
-        <p class="kicker">Browse the site.... or pick one bite</p>
-      </div>
       <div class="bite3d-grid">
-        <a class="bite3d" href="#/work" data-goto-offer="gtm"><span class="bev"><span class="face"><span class="bite-main"><h3>Launch your biz</h3><p>From idea to paying customers.</p></span><span class="go"><span>Idea · Product · Service</span><i>→</i></span></span></span></a>
-        <a class="bite3d" href="#/work"><span class="bev"><span class="face"><span class="bite-main"><h3>Fix your biz</h3><p>Two ways to fix it — auditing, or quick advising from “THE BIZ”.</p></span><span class="go"><span>Pick your fix</span><i>→</i></span></span></span></a>
-        <a class="bite3d" href="#/work" data-goto-offer="deal"><span class="bev"><span class="face"><span class="bite-main"><h3>“Yes/no” the biz</h3><p>A straight yes or no from “THE BIZ” on a deal.</p></span><span class="go"><span>One deal · One answer</span><i>→</i></span></span></span></a>
-        <a class="bite3d" href="#/book"><span class="bev"><span class="face"><span class="bite-main"><h3>Consult with “THE BIZ”</h3><p>The higher-end service — “THE BIZ” in your corner, one-on-one, working your biz with you over time. Not a one-off fix.</p></span><span class="go"><span>Premium · One-on-one</span><i>→</i></span></span></span></a>
-        <a class="bite3d" href="#/partner"><span class="bev"><span class="face"><span class="bite-main"><h3>Partner with “THE BIZ”</h3><p>Your brand in front of 450K+ people who trust him.</p></span><span class="go"><span>Let’s work together</span><i>→</i></span></span></span></a>
-        <a class="bite3d" href="#/book" data-segment="booking"><span class="bev"><span class="face"><span class="bite-main"><h3>Book “THE BIZ”</h3><p>Podcasts, stages, panels &amp; radio — book him as a guest, speaker or host.</p></span><span class="go"><span>Guest · Speaker · Host</span><i>→</i></span></span></span></a>
+        <a class="bite3d" href="#/work" data-goto-offer="gtm"><span class="bev"><span class="face"><span class="bite-main"><h3>Launch your biz</h3><p>From idea to paying customers.</p></span><span class="go"><span>Idea · Product · Service</span><i aria-hidden="true">→</i></span></span></span></a>
+        <a class="bite3d" href="#/work"><span class="bev"><span class="face"><span class="bite-main"><h3>Fix your biz</h3><p>Two ways to fix it — auditing, or quick advising from “THE BIZ”.</p></span><span class="go"><span>Pick your fix</span><i aria-hidden="true">→</i></span></span></span></a>
+        <a class="bite3d" href="#/work" data-goto-offer="deal"><span class="bev"><span class="face"><span class="bite-main"><h3>“Yes/no” the biz</h3><p>A straight yes or no from “THE BIZ” on a deal.</p></span><span class="go"><span>One deal · One answer</span><i aria-hidden="true">→</i></span></span></span></a>
+        <a class="bite3d" href="#/book"><span class="bev"><span class="face"><span class="bite-main"><h3>Consult with “THE BIZ”</h3><p>The higher-end service — “THE BIZ” in your corner, one-on-one, working your biz with you over time. Not a one-off fix.</p></span><span class="go"><span>Premium · One-on-one</span><i aria-hidden="true">→</i></span></span></span></a>
+        <a class="bite3d" href="#/partner"><span class="bev"><span class="face"><span class="bite-main"><h3>Partner with “THE BIZ”</h3><p>Your brand in front of 450K+ people who trust him.</p></span><span class="go"><span>Let’s work together</span><i aria-hidden="true">→</i></span></span></span></a>
+        <a class="bite3d" href="#/book" data-segment="booking"><span class="bev"><span class="face"><span class="bite-main"><h3>Book “THE BIZ”</h3><p>Podcasts, stages, panels &amp; radio — book him as a guest, speaker or host.</p></span><span class="go"><span>Guest · Speaker · Host</span><i aria-hidden="true">→</i></span></span></span></a>
       </div>
     </div>
 
@@ -314,10 +337,19 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
   </section>
 <style>
 /* ig rail */
-.ig-rail{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:55;display:flex;flex-direction:column;align-items:center;gap:10px;background:linear-gradient(160deg,#26251f,#141310);color:#d4a437;padding:14px 8px;text-decoration:none;border-radius:14px 0 0 14px;box-shadow:0 10px 30px rgba(101,74,0,.35)}
-.ig-rail svg{width:20px;height:20px;fill:none;stroke:#d4a437;stroke-width:2}
-.ig-rail span{writing-mode:vertical-rl;font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
-@media(max-width:640px){.ig-rail{top:auto;bottom:14px;right:14px;transform:none;width:46px;height:46px;padding:0;justify-content:center;border-radius:50%}.ig-rail span{display:none}}
+.ig-rail{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:55;display:flex;flex-direction:column;align-items:center;gap:0;width:46px;background:linear-gradient(160deg,#26251f,#141310);color:#d4a437;padding:14px 0 16px;text-decoration:none;border:1px solid rgba(212,164,55,.45);border-right:0;border-radius:16px 0 0 16px;box-shadow:0 10px 30px rgba(101,74,0,.35);transition:border-color .2s}
+.ig-rail:hover{border-color:rgba(238,194,94,.85)}
+.ig-rail-badge{width:32px;height:32px;flex:none;display:grid;place-items:center;border:1px solid rgba(212,164,55,.5);border-radius:50%;background:rgba(212,164,55,.08)}
+.ig-rail svg{width:19px;height:19px;fill:none;stroke:#d4a437;stroke-width:1.8;display:block}
+.ig-rail-rule{width:18px;height:1px;flex:none;background:rgba(212,164,55,.45);margin:12px 0}
+.ig-rail-name{writing-mode:vertical-rl;font-size:10.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap;line-height:1}
+.ig-rail-count{writing-mode:vertical-rl;font-family:var(--disp);font-size:14px;font-weight:700;letter-spacing:.1em;white-space:nowrap;line-height:1;margin-top:12px}
+.ig-rail-label{writing-mode:vertical-rl;font-size:9px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;white-space:nowrap;line-height:1;margin-top:6px;opacity:.72}
+@media(max-width:640px){.ig-rail{top:auto;bottom:14px;right:14px;transform:none;width:50px;height:50px;padding:0;justify-content:center;border:1px solid rgba(212,164,55,.5);border-radius:50%}.ig-rail-badge{width:36px;height:36px}.ig-rail-rule,.ig-rail-name,.ig-rail-count,.ig-rail-label{display:none}}
+
+/* Score My Biz page intro — the leak pitch that used to lead the home page lives here now */
+.leak-lede{font-family:var(--disp);font-weight:500;font-size:clamp(22px,2.8vw,30px);line-height:1.3;color:var(--paper);margin-top:20px}
+.leak-lines{font-family:var(--disp);font-weight:500;font-size:clamp(17px,2vw,21px);line-height:1.4;color:var(--paper-2);margin-top:8px}
 
 /* scorecard wizard */
 .wizard{border:1px solid var(--line);border-radius:24px;background:var(--panel);box-shadow:var(--shadow);overflow:hidden}
@@ -526,6 +558,8 @@ header{background:linear-gradient(180deg,rgba(242,214,120,.96),rgba(212,171,55,.
 footer{background:radial-gradient(900px 340px at 12% -10%,rgba(238,194,94,.16),transparent 60%),#141310}
 .ig-rail{background:linear-gradient(160deg,#3b392f,#141310 60%,#000);color:var(--gold-ink);box-shadow:inset 0 1px 0 rgba(255,226,160,.3),0 10px 30px rgba(101,74,0,.35)}
 .ig-rail svg{stroke:var(--gold-ink)}
+.ig-rail-badge{border-color:rgba(238,194,94,.55);background:rgba(238,194,94,.08)}
+.ig-rail-rule{background:rgba(238,194,94,.45)}
 .dot.active{background:linear-gradient(180deg,#3b392f,#141310);color:var(--gold-ink)}
 .scale input:checked{background:#141310;border-color:#141310}
 .scale input:checked+.opt .n,.scale input:checked+.opt .w{color:var(--gold-ink)}
@@ -560,7 +594,7 @@ footer{background:radial-gradient(900px 340px at 12% -10%,rgba(238,194,94,.16),t
 /* reel pulled further left — about an inch on wide screens, a touch less below that */
 @media(min-width:901px){.hero-reel{transform:translateX(-24px)}}
 @media(min-width:1101px){
-  .hero-grid{grid-template-columns:minmax(520px,.8fr) 1.05fr;gap:clamp(28px,3vw,44px)}
+  .hero-grid{grid-template-columns:minmax(560px,1fr) .85fr;gap:clamp(28px,3vw,44px)}
   .hero-reel{transform:translateX(-20px)}
 }
 .portrait-wrap{padding-bottom:clamp(48px,5vw,68px)}
@@ -598,7 +632,7 @@ legend .qn{font-size:12px}
 .rate-tbd{font-size:13.5px}
 .foot-cols p{color:rgba(247,242,230,.88)}
 .foot-row{color:rgba(247,242,230,.82);font-size:12.5px}
-.ig-rail span{font-size:11px}
+.ig-rail-name{font-size:11px}
 @media(max-width:560px){.stat .d{font-size:12.5px}}
 /* black header strip — gold + warm-white type on black, gold CONTACT */
 header{background:linear-gradient(180deg,#26251f 0%,#141310 55%,#050505 100%);border-bottom:1px solid rgba(212,164,55,.45);box-shadow:inset 0 1px 0 rgba(255,226,160,.18),0 10px 30px rgba(60,40,0,.25)}
@@ -700,15 +734,27 @@ footer::after{content:"";position:absolute;inset:0;background:linear-gradient(10
   .bite3d .face{flex-direction:column;align-items:flex-start;gap:12px;padding:24px 28px 22px}
   .bite3d .go{flex-direction:row;align-items:center;gap:12px;text-align:left}
 }
+/* hero offering summary — the six ways in, each offering on its own single line (no wrapping) in the home page top section */
+.hero-summary{margin-top:28px;max-width:none}
+.hero-summary .kicker{margin-bottom:12px}
+.hero-summary-p{font-size:clamp(14px,1.38vw,17.5px);line-height:1.55;font-weight:500;color:var(--muted);letter-spacing:-.012em}
+.hero-summary-line{display:block;padding:2px 0;white-space:nowrap}
+.hero-summary-p a{font-family:var(--disp);font-weight:700;color:var(--paper);text-decoration:underline;text-decoration-color:rgba(20,19,16,.38);text-underline-offset:3px;text-decoration-thickness:1.5px;white-space:nowrap}
+.hero-summary-p a:hover{text-decoration-color:var(--paper);color:#000}
+/* one column / phones: type scales with the screen so every line still fits on one line */
+@media(max-width:900px){.hero-summary-p{font-size:clamp(13px,2.1vw,16.5px)}}
+@media(max-width:640px){.hero-summary-p{font-size:clamp(9.5px,2.62vw,13px);line-height:1.6}}
 </style>
 
   <!-- SCORECARD PAGE -->
-  <section class="view" data-view="scorecard" aria-label="Find your biz leak">
+  <section class="view" data-view="scorecard" aria-label="Score My Biz — the Biz Check">
     <div class="sec"><span class="wm wm-sec" aria-hidden="true">LEAK</span><div class="wrap reveal">
       <div class="sec-head">
-        <p class="kicker">Free · 2 minute assessment</p>
-        <h2>Find your <em>biz leak.</em></h2>
-        <p class="lead">New here? Simple: the Biz Scale Scorecard is a free check-up for your biz. Answer 9 quick questions. It scores the 3 spots every biz leaks money — what a customer costs you, whether they come back, and what you actually keep. Your lowest score is your #1 leak. That’s the spot to fix first.</p>
+        <p class="kicker">Score My Biz · The Biz Check · Free</p>
+        <h2>Score <em>my biz.</em></h2>
+        <p class="leak-lede">Your biz isn’t <em>broken</em>. It’s <em>leaking</em>.</p>
+        <p class="leak-lines">Find the leak. Fix the leak. Grow your biz.</p>
+        <p class="lead">New here? Simple: the Biz Scale Scorecard is a free check-up for your biz. Answer 9 quick questions. It scores the 3 spots every biz leaks money — what a customer costs you, whether they come back, and what you actually keep. Your lowest score is your #1 leak. That’s the spot to fix first. Just 2 minutes to find your #1 leak.</p>
       </div>
 
       <div class="wizard" id="wizard">
@@ -947,7 +993,7 @@ footer::after{content:"";position:absolute;inset:0;background:linear-gradient(10
   <div class="wrap">
     <p class="foot-huge">Mind Your <i>Biz</i></p>
     <div class="foot-cols">
-      <div><h3>Explore</h3><a href="#/scorecard">Find your biz leak (free)</a><a href="#/work">Work with “THE BIZ”</a><a href="#/partner">Partner with “THE BIZ”</a><a href="#/about">About</a><a href="#/book">Contact</a></div>
+      <div><h3>Explore</h3><a href="#/scorecard">Score My Biz (free)</a><a href="#/work">Work with “THE BIZ”</a><a href="#/partner">Partner with “THE BIZ”</a><a href="#/about">About</a><a href="#/book">Contact</a></div>
       <div class="foot-links"><h3>Links</h3><a href="https://instagram.com/evanthebiz" target="_blank" rel="noopener">Instagram — “THE BIZ”</a><a href="https://www.linkedin.com/in/evan-melandro-308657452/" target="_blank" rel="noopener">LinkedIn — “THE BIZ”</a><a href="https://open.spotify.com/show/27Ph3D6W7KRR07Gb6TR6Oi" target="_blank" rel="noopener">Spotify — “Mind Your Biz”</a></div>
     </div>
     <div class="foot-row"><span>© <span id="yr">2026</span> Mind Your Biz · “Success Without BS”</span><span>mindyourbiz.biz</span></div>
@@ -1054,6 +1100,10 @@ header{padding-top:env(safe-area-inset-top,0px)}
 "use strict";
 document.getElementById('yr').textContent=new Date().getFullYear();
 
+/* promo bar — dismiss for this view only, nothing stored */
+var promoClose=document.getElementById('promo-close');
+if(promoClose)promoClose.addEventListener('click',function(){var pb=document.getElementById('promo-bar');if(pb)pb.style.display='none';setStick();});
+
 /* keep any in-page scroll fully below the sticky header, at any width */
 function setStick(){
   var h=document.querySelector('header');
@@ -1129,7 +1179,7 @@ function render(){
   bar.style.width=(answered()/9*100)+'%';
   countEl.textContent=answered()+' of 9 answered';
   backBtn.style.visibility=step>1?'visible':'hidden';
-  nextBtn.textContent=step===3?'Find My #1 Leak →':'Next bite →';
+  nextBtn.textContent=step===3?'Score My Biz →':'Next bite →';
 }
 document.getElementById('sc-form').addEventListener('change',function(){err.style.display='none';render();});
 backBtn.addEventListener('click',function(){if(step>1){step--;err.style.display='none';render();document.getElementById('wizard').scrollIntoView({behavior:'smooth',block:'start'});}});
