@@ -234,8 +234,9 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
         <div class="nav-dd-panel" id="dd-panel" role="menu">
           <a href="#/scorecard" data-nav="scorecard" role="menuitem"><span class="dd-t">Biz Check / Scorecard</span><span class="dd-d">Free · 2 minutes · names your #1 leak</span></a>
           <a href="#/work" data-nav="work" role="menuitem"><span class="dd-t">Work with “THE BIZ”</span><span class="dd-d">Four ways in — one-to-one with “THE BIZ”</span></a>
+          <a href="#/book" data-nav="book" role="menuitem"><span class="dd-t">Consult with “THE BIZ”</span><span class="dd-d">free, quick assessment</span></a>
           <a href="#/partner" data-nav="partner" role="menuitem"><span class="dd-t">Partner with “THE BIZ”</span><span class="dd-d">Your brand in front of 450K+ people</span></a>
-          <a href="#/book" data-nav="book" role="menuitem"><span class="dd-t">Request a consultation</span><span class="dd-d">free, quick assessment</span></a>
+          <a href="#/book" data-nav="book" data-segment="booking" role="menuitem"><span class="dd-t">Book “THE BIZ”</span><span class="dd-d">Guest, speaker or host — podcasts, stages &amp; events</span></a>
         </div>
       </div>
       <a href="#/about" data-nav="about">About</a>
@@ -288,15 +289,16 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
       </div>
       <div class="bite3d-grid">
         <a class="bite3d" href="#/scorecard"><span class="bev"><span class="face"><span class="bite-main"><h3>Find your biz leak</h3><p>9 quick questions. We name the #1 spot your biz loses money.</p></span><span class="go"><span>2 minute assessment</span><i>→</i></span></span></span></a>
-        <a class="bite3d" href="#/work"><span class="bev"><span class="face"><span class="bite-main"><h3>Fix your biz</h3><p>Work with “THE BIZ” one-to-one.</p></span><span class="go"><span>Find out how</span><i>→</i></span></span></span></a>
+        <a class="bite3d" href="#/work"><span class="bev"><span class="face"><span class="bite-main"><h3>Fix your biz</h3><p>Work with “THE BIZ” one-on-one.</p></span><span class="go"><span>Find out how</span><i>→</i></span></span></span></a>
+        <a class="bite3d" href="#/book"><span class="bev"><span class="face"><span class="bite-main"><h3>Consult with “THE BIZ”</h3><p>Only need consulting? Talk to “THE BIZ” one-to-one.</p></span><span class="go"><span>Free, quick assessment</span><i>→</i></span></span></span></a>
         <a class="bite3d" href="#/partner"><span class="bev"><span class="face"><span class="bite-main"><h3>Partner with “THE BIZ”</h3><p>Your brand in front of 450K+ people who trust him.</p></span><span class="go"><span>Let’s work together</span><i>→</i></span></span></span></a>
-        <a class="bite3d" href="#/book"><span class="bev"><span class="face"><span class="bite-main"><h3>Request a consultation</h3><p>Only need consulting? Talk to “THE BIZ” one-to-one.</p></span><span class="go"><span>Free, quick assessment</span><i>→</i></span></span></span></a>
+        <a class="bite3d" href="#/book" data-segment="booking"><span class="bev"><span class="face"><span class="bite-main"><h3>Book “THE BIZ”</h3><p>Podcasts, stages, panels &amp; radio — book him as a guest, speaker or host.</p></span><span class="go"><span>Guest · Speaker · Host</span><i>→</i></span></span></span></a>
       </div>
     </div>
 
     <div class="wrap">
       <div class="cta-band">
-        <div><h3>Questions? <em>Just ask.</em></h3><p>Consulting, speaking, partnerships — or something else entirely. Whatever your inquiry, reach out and “THE BIZ” will get back to you.</p></div>
+        <div><h3>Questions? <em>Just ask.</em></h3><p>Consulting, speaking, partnerships — or something else entirely. Reach out and “THE BIZ” will get back to you ASAP.</p></div>
         <a class="btn btn-gold" href="#/book">Get in touch</a>
       </div>
     </div>
@@ -831,10 +833,10 @@ footer::after{content:"";position:absolute;inset:0;background:linear-gradient(10
   </section>
 
   <!-- BOOK PAGE -->
-  <section class="view" data-view="book" aria-label="Fix your biz — request a consultation">
+  <section class="view" data-view="book" aria-label="Fix your biz — consult with “THE BIZ”">
     <div class="sec"><span class="wm wm-sec" aria-hidden="true">START</span><div class="wrap reveal">
       <div class="sec-head">
-        <p class="kicker">Request a consultation</p>
+        <p class="kicker">Consult with “THE BIZ”</p>
         <h2>Fix your biz — <em>start here.</em></h2>
         <p class="lead">This form sends your request to “THE BIZ” and his team. You pick the way in, say where your biz leaks, and leave an email. They read every request, confirm the exact price and format in writing, and reply to that email. Nothing is booked — and nothing is charged — until you say yes. Asking costs nothing. Prefer email? <a href="mailto:thebiz@mindyourbiz.biz">thebiz@mindyourbiz.biz</a></p>
       </div>
@@ -842,7 +844,7 @@ footer::after{content:"";position:absolute;inset:0;background:linear-gradient(10
         <form class="form-grid" id="consult-form" novalidate>
           <p class="form-step-label">Step A — Your biz</p>
           <div class="field full"><label for="f-segment">Which way in fits your biz?</label>
-            <select id="f-segment" required><option value="">Choose…</option><option value="scorecard">Fix My Leaks</option><option value="deal">Deal Review</option><option value="gtm">Launch Plan</option><option value="audit">Full Biz Audit</option><option value="unsure">Not sure — help me pick</option></select></div>
+            <select id="f-segment" required><option value="">Choose…</option><option value="scorecard">Fix My Leaks</option><option value="deal">Deal Review</option><option value="gtm">Launch Plan</option><option value="audit">Full Biz Audit</option><option value="booking">Book “THE BIZ” — guest / speaker / host</option><option value="unsure">Not sure — help me pick</option></select></div>
           <div class="field"><label for="f-revenue">Annual revenue</label>
             <select id="f-revenue" required><option value="">Choose…</option><option>Pre-revenue</option><option>Under $100K</option><option>$100K – $500K</option><option>$500K – $1M</option><option>$1M – $5M</option><option>$5M – $10M</option><option>$10M+</option></select></div>
           <div class="field"><label for="f-leak">Biggest leak you suspect</label>
