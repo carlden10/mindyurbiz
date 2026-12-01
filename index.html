@@ -127,7 +127,7 @@ header{position:sticky;top:0;z-index:70;background:rgba(184,134,47,.94);backdrop
 .nav-dd-btn{background:none;border:0;font-family:var(--sans);font-size:14px;font-weight:700;color:var(--paper-2);padding:10px 0;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
 .nav-dd-btn:hover{color:var(--gold-b)}
 .nav-dd-btn.active{color:var(--gold-b)}
-.nav-dd-btn .caret{font-size:10px;color:var(--gold-b);transition:transform .2s;display:inline-block}
+.nav-dd-btn .caret{font-size:19px;font-weight:800;line-height:1;color:var(--gold-b);transition:transform .2s;display:inline-block}
 .nav-dd.open .nav-dd-btn .caret{transform:rotate(180deg)}
 .nav-dd-panel{display:none;position:absolute;top:calc(100% + 8px);right:0;width:330px;max-width:86vw;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:8px;box-shadow:var(--shadow);z-index:80}
 .nav-dd-panel::before{content:"";position:absolute;top:-10px;left:0;right:0;height:10px}
@@ -192,7 +192,7 @@ header{position:sticky;top:0;z-index:70;background:rgba(184,134,47,.94);backdrop
 .bites-head{margin-bottom:26px}
 .bites-head h2{font-size:clamp(32px,4vw,48px);font-weight:600}
 .bites-head h2 em{font-style:normal;color:var(--gold-b)}
-.bite-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.bite-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
 @media(max-width:820px){.bite-grid{grid-template-columns:1fr}}
 .bite{background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--rad);padding:26px 24px 22px;text-decoration:none;display:flex;flex-direction:column;transition:border-color .2s,background .2s;box-shadow:0 10px 30px rgba(101,74,0,.20)}
 .bite:hover{border-color:var(--line-gold);background:var(--panel-2)}
@@ -229,7 +229,7 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
 
 <header>
   <div class="wrap nav">
-    <a href="#/home" class="brand"><span class="brand-logo"><img src="assets/asset-1.png" alt="Mind Your Biz logo — bright gold lettering with a lightbulb on black" /></span><span class="brand-txt"><span class="m">Mind Your <i>Biz</i></span><span class="s">Ft. “THE BIZ”</span></span></a>
+    <a href="#/home" class="brand"><span class="brand-logo"><img src="assets/asset-1.png" alt="Mind Your Biz logo — the gold print from the shirt in the hero photo" /></span><span class="brand-txt"><span class="m">Mind Your <i>Biz</i></span><span class="s">Ft. “THE BIZ”</span></span></a>
     <nav class="nav-links" id="menu" aria-label="Main">
       <div class="nav-dd" id="nav-dd">
         <button class="nav-dd-btn" id="dd-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="dd-panel">Offerings <span class="caret" aria-hidden="true">▾</span></button>
@@ -260,7 +260,7 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
       <div class="wrap hero-grid">
         <div>
           <div class="hero-top"><span>Consultant · Speaker · Author · Podcast Host</span></div>
-          <h1>Fix it with <strong>“THE&nbsp;BIZ”</strong></h1>
+          <h1>Fix your biz with <strong>“THE&nbsp;BIZ”</strong></h1>
           <p class="hero-lede">Your biz isn’t <em>broken</em>. It’s <em>leaking</em>.</p>
           <p class="hero-lines"><span>Find the leak.</span> <span class="g">Fix the leak.</span> <span>Grow your biz.</span></p>
           <p class="hero-sub"><span class="hero-sub-line">Consulting, speaking and brand partnerships.</span><span class="hero-sub-line">From the producer of <b>$50M+ in revenue</b>.</span><span class="hero-sub-line">Just 2 minutes to find your #1 leak.</span></p>
@@ -292,6 +292,7 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
         <a class="bite" href="#/scorecard"><h3>Find your biz leak</h3><p>9 quick questions. We name the #1 spot your biz loses money.</p><span class="go"><span>2 minute assessment</span><i>→</i></span></a>
         <a class="bite" href="#/work"><h3>Fix your biz</h3><p>Work with “THE BIZ” one-to-one. He finds it, you fix it — in order.</p><span class="go"><span>Find out how</span><i>→</i></span></a>
         <a class="bite" href="#/partner"><h3>Partner with “THE BIZ”</h3><p>Your brand in front of 450K+ people who trust him.</p><span class="go"><span>Let’s work together</span><i>→</i></span></a>
+        <a class="bite" href="#/book"><h3>Request a consultation</h3><p>Only want a consultation? Skip the rest — talk to “THE BIZ” about your biz, one-to-one.</p><span class="go"><span>Free, quick assessment</span><i>→</i></span></a>
       </div>
     </div>
 
@@ -549,10 +550,11 @@ footer{background:radial-gradient(900px 340px at 12% -10%,rgba(238,194,94,.16),t
 .wizard{position:relative}
 .wizard>*{position:relative;z-index:1}
 .wizard::before{content:"BIZ";position:absolute;right:-26px;top:64px;font-family:var(--disp);font-weight:800;font-size:clamp(200px,26vw,330px);line-height:.8;color:transparent;-webkit-text-stroke:1.5px rgba(20,19,16,.07);pointer-events:none;user-select:none;z-index:0}
-/* logo — CC's exact logo image, used as-is: bright glowing gold on black, its black ground melts into the black header strip */
+/* logo — cut straight from the shirt in the hero photo: same metallic gold, same thin outline, same proportions as the print; not the glowing version. Its black ground melts into the black header strip */
 .brand{display:flex;align-items:center;gap:12px}
 .brand-logo{display:flex;background:none;border:0;border-radius:0;padding:0;box-shadow:none}
-.brand-logo img{height:46px;width:auto;border-radius:3px}
+.brand-logo img{height:54px;width:auto;border-radius:3px}
+@media(max-width:560px){.brand-logo img{height:46px}}
 .brand-txt{display:flex;flex-direction:column}
 /* sizzle reel — hosted on the site, plays in the browser */
 .reel-wrap{padding-bottom:clamp(48px,5vw,68px)}
@@ -564,6 +566,12 @@ footer{background:radial-gradient(900px 340px at 12% -10%,rgba(238,194,94,.16),t
 @media(min-width:1101px){
   .hero .wrap{width:min(1400px,calc(100% - 40px))}
   .hero-grid{grid-template-columns:minmax(600px,.95fr) 1fr;gap:clamp(36px,4vw,56px)}
+}
+/* reel pulled further left — about an inch on wide screens, a touch less below that */
+@media(min-width:901px){.hero-reel{transform:translateX(-24px)}}
+@media(min-width:1101px){
+  .hero-grid{grid-template-columns:minmax(520px,.8fr) 1.05fr;gap:clamp(28px,3vw,44px)}
+  .hero-reel{transform:translateX(-20px)}
 }
 .portrait-wrap{padding-bottom:clamp(48px,5vw,68px)}
 .portrait-wrap .portrait .ring{margin-inline:auto}
