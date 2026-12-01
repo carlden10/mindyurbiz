@@ -288,7 +288,7 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
       </div>
       <div class="bite3d-grid">
         <a class="bite3d" href="#/scorecard"><span class="bev"><span class="face"><span class="bite-main"><h3>Find your biz leak</h3><p>9 quick questions. We name the #1 spot your biz loses money.</p></span><span class="go"><span>2 minute assessment</span><i>→</i></span></span></span></a>
-        <a class="bite3d" href="#/work"><span class="bev"><span class="face"><span class="bite-main"><h3>Fix your biz</h3><p>Work with “THE BIZ” one-to-one. He finds it, you fix it — in order.</p></span><span class="go"><span>Find out how</span><i>→</i></span></span></span></a>
+        <a class="bite3d" href="#/work"><span class="bev"><span class="face"><span class="bite-main"><h3>Fix your biz</h3><p>Work with “THE BIZ” one-to-one.</p></span><span class="go"><span>Find out how</span><i>→</i></span></span></span></a>
         <a class="bite3d" href="#/partner"><span class="bev"><span class="face"><span class="bite-main"><h3>Partner with “THE BIZ”</h3><p>Your brand in front of 450K+ people who trust him.</p></span><span class="go"><span>Let’s work together</span><i>→</i></span></span></span></a>
         <a class="bite3d" href="#/book"><span class="bev"><span class="face"><span class="bite-main"><h3>Request a consultation</h3><p>Only need consulting? Talk to “THE BIZ” one-to-one.</p></span><span class="go"><span>Free, quick assessment</span><i>→</i></span></span></span></a>
       </div>
@@ -296,8 +296,8 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
 
     <div class="wrap">
       <div class="cta-band">
-        <div><h3>Start free. <em>Start now.</em></h3><p>Not sure where your biz leaks? The free check names it in 2 minutes.</p></div>
-        <a class="btn btn-gold" href="#/scorecard">Find my leak</a>
+        <div><h3>Questions? <em>Just ask.</em></h3><p>Consulting, speaking, partnerships — or something else entirely. Whatever your inquiry, reach out and “THE BIZ” will get back to you.</p></div>
+        <a class="btn btn-gold" href="#/book">Get in touch</a>
       </div>
     </div>
 
@@ -658,18 +658,21 @@ footer::after{content:"";position:absolute;inset:0;background:linear-gradient(10
 /* CTA band tightened to the bars' width so its button sits closer to its text */
 .cta-band{max-width:1020px;margin-left:auto;margin-right:auto}
 .bite3d-grid{display:grid;grid-template-columns:1fr;gap:26px;max-width:1020px;margin-inline:auto}
-/* one single layer, one continuous blended gradient — no rims, no seams, no lines */
+/* NEW realistic 3D ingot: one cast piece of gold — a single smooth, fully blended
+   gradient with a feathered light bloom and deep base shading. No rims, no seams,
+   no section lines anywhere on the bar. */
 .bite3d{
   display:block;text-decoration:none;position:relative;
   padding:0;
-  clip-path:polygon(2.4% 0,97.6% 0,100% 100%,0 100%);
+  clip-path:polygon(3.2% 0,96.8% 0,100% 100%,0 100%);
   background:
-    radial-gradient(135% 185% at 18% -10%,rgba(255,252,230,.40) 0%,rgba(255,252,230,.22) 28%,rgba(255,252,230,.09) 52%,rgba(255,252,230,.02) 68%,rgba(255,252,230,0) 82%),
-    linear-gradient(165deg,#f9e68f 0%,#f6db7c 10%,#f3d46e 20%,#efcb60 30%,#eac554 40%,#e4bc49 50%,#dfb843 60%,#d8af3b 70%,#cfa434 80%,#c2982c 90%,#a67c22 100%);
-  filter:drop-shadow(0 20px 18px rgba(74,50,0,.45));
+    radial-gradient(115% 165% at 50% -38%,rgba(255,254,240,.52) 0%,rgba(255,250,224,.26) 30%,rgba(255,246,205,.10) 52%,rgba(255,246,205,0) 72%),
+    radial-gradient(120% 175% at 14% -8%,rgba(255,248,214,.34) 0%,rgba(255,248,214,.12) 38%,rgba(255,248,214,0) 64%),
+    linear-gradient(174deg,#fdf0a2 0%,#fae488 12%,#f6d872 24%,#f1cd5c 36%,#ecc54e 47%,#e6bb42 57%,#dfae38 67%,#d5a231 76%,#c6912a 84%,#b17e22 91%,#956818 96%,#7d5514 100%);
+  filter:drop-shadow(0 24px 17px rgba(74,50,0,.42)) drop-shadow(0 5px 6px rgba(74,50,0,.30));
   transition:filter .2s;
 }
-.bite3d:hover{filter:drop-shadow(0 22px 20px rgba(74,50,0,.5)) brightness(1.05)}
+.bite3d:hover{filter:drop-shadow(0 26px 19px rgba(74,50,0,.46)) drop-shadow(0 5px 6px rgba(74,50,0,.30)) brightness(1.05)}
 /* inner wrappers carry no paint of their own — the bar is a single surface */
 .bite3d .bev{display:block;padding:0;background:none;box-shadow:none}
 /* content face: layout only, transparent over the bar's one gradient */
