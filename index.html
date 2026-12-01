@@ -1343,5 +1343,47 @@ legend{font-size:17px}
   .foot-huge{font-size:clamp(38px,11.5vw,60px)}
 }
 </style>
+<style>
+/* ===== TALLER, FULLER HEADER — everything scales UP with it, nothing shrinks ===== */
+:root{--stick:152px}
+header .wrap{width:min(1420px,calc(100% - 48px))}
+header .nav{min-height:120px;padding-top:16px;padding-bottom:16px;gap:28px}
+.brand{gap:18px}
+.brand-logo img{height:88px}
+header .brand .m{font-size:32px;line-height:1.05}
+header .brand .s{font-size:14.5px;letter-spacing:.24em;margin-top:5px}
+.nav-links{gap:44px}
+.nav-links a,header .nav-dd-btn{font-size:18.5px;padding-top:14px;padding-bottom:14px}
+header .nav-dd-btn .caret{font-size:24px}
+header .nav-cta{padding:16px 34px!important;font-size:17.5px;letter-spacing:.07em;min-height:58px;display:inline-flex;align-items:center;justify-content:center}
+.burger{width:60px;height:60px;font-size:24px;border-radius:14px}
+.promo-bar .wrap{min-height:48px;padding-top:11px;padding-bottom:11px;gap:14px}
+.promo-txt,.promo-link{font-size:14.5px}
+.promo-close{font-size:20px;padding:6px 6px}
+@media(max-width:900px){
+  .nav-links{max-height:calc(100dvh - 120px - env(safe-area-inset-top,0px))}
+  header .nav{min-height:98px;padding-top:12px;padding-bottom:12px}
+  .brand-logo img{height:66px}
+  header .brand .m{font-size:26px}
+  header .brand .s{font-size:12px}
+}
+@media(max-width:560px){
+  .promo-txt,.promo-link{font-size:12.5px}
+  .brand-logo img{height:60px}
+}
+@media(max-width:380px){
+  .brand-logo img{height:52px}
+  header .brand .m{font-size:22px}
+}
+/* ===== TAGLINE — bigger, a little tighter / less blank space around it ===== */
+.hero-grid{padding-top:clamp(30px,3.6vw,52px)}
+.hero-top{padding-bottom:9px;margin-bottom:18px}
+.hero-top .tagline{font-size:clamp(19px,1.95vw,24px);letter-spacing:.10em;line-height:1.15;gap:clamp(8px,1vw,16px)}
+@media(min-width:1101px){.hero-top .tagline{font-size:clamp(17px,1.55vw,22.5px);letter-spacing:.09em}}
+@media(min-width:901px) and (max-width:1100px){.hero-top .tagline{font-size:18.5px;letter-spacing:.09em}}
+@media(max-width:900px){.hero-top{padding-bottom:8px;margin-bottom:16px}.hero-top .tagline{font-size:clamp(17px,2.6vw,21px)}}
+@media(max-width:560px){.hero-top .tagline{font-size:clamp(9.5px,2.85vw,12.5px);letter-spacing:.04em;gap:5px}}
+@media(max-width:380px){.hero-top .tagline{font-size:clamp(8.5px,2.8vw,10px);letter-spacing:.03em;gap:4px}}
+</style>
 </body>
 </html>
