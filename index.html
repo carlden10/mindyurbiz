@@ -292,7 +292,7 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
           <p class="hero-sub"><span class="hero-sub-line">Consulting, speaking and brand partnerships.</span><span class="hero-sub-line">From the producer of <b>$50M+ in revenue</b>.</span></p>
           <div class="hero-summary">
             <p class="kicker">Browse the site.... or pick one bite</p>
-            <div class="hero-summary-p"><span class="hero-summary-line"><a href="#/work" data-goto-offer="gtm">Launch your biz</a> — Idea to paying customers.</span><span class="hero-summary-line"><a href="#/work">Fix your biz</a> — Audit or advice from “THE BIZ”.</span><span class="hero-summary-line"><a href="#/work" data-goto-offer="deal">“Yes/no” the biz</a> — A straight yes/no on a deal.</span><span class="hero-summary-line"><a href="#/book">Consult with “THE BIZ”</a> — Premium 1-on-1.</span><span class="hero-summary-line"><a href="#/partner">Partner with “THE BIZ”</a> — Your brand to 450K+.</span><span class="hero-summary-line"><a href="#/book" data-segment="booking">Book “THE BIZ”</a> — Podcasts, stages &amp; radio.</span><span class="hero-summary-line"><a href="#/shop">Study “THE BIZ”</a> — Four e-books — Book 1 free.</span></div>
+            <div class="hero-summary-p"><span class="hero-summary-line line-fit"><a href="#/work" data-goto-offer="gtm">Launch your biz</a> — From idea to paying customers.</span><span class="hero-summary-line line-fit"><a href="#/work">Fix your biz</a> — Audit/advice/ideas from “THE BIZ”.</span><span class="hero-summary-line"><a href="#/work" data-goto-offer="deal">“Yes/no” the biz</a> — A straight yes/no on a deal.</span><span class="hero-summary-line line-fit"><a href="#/book">Consult with “THE BIZ”</a> — Premium 1-on-1 guidance.</span><span class="hero-summary-line line-fit"><a href="#/partner">Partner with “THE BIZ”</a> — Get in front of 450K+.</span><span class="hero-summary-line line-fit line-book"><a href="#/book" data-segment="booking">Book “THE BIZ”</a> — Podcasts, stages, panels &amp; media — guest, speaker, host.</span><span class="hero-summary-line line-fit"><a href="#/shop">Study “THE BIZ”</a> — Learn from lessons &amp; stories.</span></div>
           </div>
         </div>
         <figure class="hero-reel">
@@ -1672,6 +1672,22 @@ header .nav-cta{min-height:50px;padding-top:12px!important;padding-bottom:12px!i
 @media(max-width:640px){
   .bite3d .bev{padding:9px 9px 13px}
   .bite3d .face{padding:22px 24px 20px}
+}
+</style>
+<style>
+/* hero lines 1, 2, 4, 5, 6 & 7 — lengthened wording kept on ONE line:
+   readable sizes from the last fix are unchanged for lines 1, 2, 4, 5 & 7 (only tighter
+   tracking on those lines plus a slight widen into the hero grid gap /
+   page edge). The Book line carries the full panels / media /
+   guest-speaker-host wording, so on phones only it runs a touch smaller
+   and tighter — the shortest faithful wording that still fits one line */
+.hero-summary-line.line-fit{letter-spacing:-.04em}
+.hero-summary-line.line-book{letter-spacing:-.06em}
+@media(min-width:901px){.hero-summary{margin-right:-28px}}
+@media(max-width:640px){
+  .hero .wrap{width:calc(100% - 12px)}
+  .hero-summary-line.line-fit{letter-spacing:-.055em}
+  .hero-summary-line.line-book{font-size:12px;letter-spacing:-.07em;transform:scaleX(.96);transform-origin:left center}
 }
 </style>
 </body>
