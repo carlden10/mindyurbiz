@@ -241,7 +241,7 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
 
 <header>
   <div class="wrap nav">
-    <a href="#/home" class="brand"><span class="brand-logo"><img src="assets/asset-1.png" alt="Mind Your Biz logo — the gold print from the shirt in the hero photo" /></span><span class="brand-txt"><span class="m">Mind Your <i>Biz</i></span><span class="s">Ft. “THE BIZ”</span></span></a>
+    <a href="#/home" class="brand"><span class="brand-logo"><img src="asset-1.png" alt="Mind Your Biz logo — the gold print from the shirt in the hero photo" /></span><span class="brand-txt"><span class="m">Mind Your <i>Biz</i></span><span class="s">Ft. “THE BIZ”</span></span></a>
     <nav class="nav-links" id="menu" aria-label="Main">
       <div class="nav-dd" id="nav-dd">
         <button class="nav-dd-btn" id="dd-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="dd-panel">Offerings <span class="caret" aria-hidden="true">▾</span></button>
@@ -287,8 +287,7 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
       <div class="wrap hero-grid">
         <div>
           <div class="hero-top"><span class="tagline"><span>Consultant</span><i aria-hidden="true">·</i><span>Speaker</span><i aria-hidden="true">·</i><span>Coach</span><i aria-hidden="true">·</i><span>Podcast&nbsp;Host</span></span></div>
-          <h1>Mind your biz with <strong>“THE&nbsp;BIZ”</strong></h1>
-          <p class="hero-lines"><span>Launch it.</span> <span class="g">Fix it.</span> <span>Grow your biz.</span></p>
+          <h1 class="hero-lines"><span>Launch it.</span> <span class="g">Fix it.</span> <span>Grow your biz.</span></h1>
           <p class="hero-sub"><span class="hero-sub-line">Consulting, speaking and brand partnerships.</span><span class="hero-sub-line">From the producer of <b>$50M+ in revenue</b>.</span></p>
           <div class="hero-summary">
             <p class="kicker">Browse the site.... or pick one bite</p>
@@ -297,7 +296,7 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
         </div>
         <figure class="hero-reel">
           <div class="reel-frame">
-            <video autoplay muted loop controls preload="auto" playsinline poster="assets/asset-2.jpg" aria-label="“THE BIZ” sizzle reel"><source src="assets/asset-3.mp4" type="video/mp4" /></video>
+            <video autoplay muted loop controls preload="auto" playsinline poster="asset-2.jpg" aria-label="“THE BIZ” sizzle reel"><source src="asset-3.mp4" type="video/mp4" /></video>
           </div>
         </figure>
       </div>
@@ -991,11 +990,11 @@ footer::after{content:"";position:absolute;inset:0;background:linear-gradient(10
         <p class="lead">Producer first, host second. This is the short version.</p>
       </div>
       <div class="reel-frame" style="margin-bottom:clamp(30px,4vw,46px)">
-        <video id="reel-about" controls preload="none" playsinline poster="assets/asset-4.jpg" aria-label="“THE BIZ” sizzle reel — watch it here on the site"><source src="assets/asset-5.mp4" type="video/mp4" /></video>
+        <video id="reel-about" controls preload="none" playsinline poster="asset-4.jpg" aria-label="“THE BIZ” sizzle reel — watch it here on the site"><source src="asset-5.mp4" type="video/mp4" /></video>
       </div>
       <div class="story">
         <figure>
-          <img src="assets/asset-6.webp" alt="“THE BIZ” in his studio, photographed in full natural colour" loading="lazy" />
+          <img src="asset-6.webp" alt="“THE BIZ” in his studio, photographed in full natural colour" loading="lazy" />
           <figcaption>NYC · Producer · Inventor · Host</figcaption>
         </figure>
         <div>
@@ -1688,6 +1687,31 @@ header .nav-cta{min-height:50px;padding-top:12px!important;padding-bottom:12px!i
   .hero .wrap{width:calc(100% - 12px)}
   .hero-summary-line.line-fit{letter-spacing:-.055em}
   .hero-summary-line.line-book{font-size:12px;letter-spacing:-.07em;transform:scaleX(.96);transform-origin:left center}
+}
+</style>
+<style>
+/* ===== HERO HEADLINE — “Launch it. Fix it. Grow your biz.” is now the dominant
+   headline, with a touch more breathing room between the hero’s lines
+   and sections ===== */
+.hero h1.hero-lines{margin-top:10px;font-size:clamp(44px,4.9vw,70px);font-weight:800;line-height:1.05;letter-spacing:-.022em;color:var(--paper)}
+.hero-top{padding-bottom:10px;margin-bottom:22px}
+.hero-sub{margin-top:22px;line-height:1.6}
+.hero-sub-line + .hero-sub-line{margin-top:6px}
+.hero-summary{margin-top:34px}
+.hero-summary .kicker{margin-bottom:14px}
+.hero-summary-p{line-height:1.65}
+.hero-summary-line{padding:5px 0}
+.hero-grid{padding-bottom:40px}
+@media(max-width:900px){
+  .hero h1.hero-lines{font-size:clamp(42px,7vw,60px)}
+}
+@media(max-width:640px){
+  .hero h1.hero-lines{margin-top:8px;font-size:clamp(37px,10.6vw,50px);line-height:1.07}
+  .hero-top{margin-bottom:18px}
+  .hero-sub{margin-top:18px}
+  .hero-summary{margin-top:28px}
+  .hero-summary-line{padding:4px 0}
+  .hero-grid{padding-bottom:34px}
 }
 </style>
 </body>
