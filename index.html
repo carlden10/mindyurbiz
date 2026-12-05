@@ -134,6 +134,9 @@ header{position:sticky;top:0;z-index:70;background:rgba(184,134,47,.94);backdrop
 .nav-links a.active{color:#000;text-decoration:underline;text-underline-offset:4px}
 .nav-cta{border:1px solid #141310;background:#141310;border-radius:999px;padding:9px 18px!important;color:#bd942c!important;font-weight:800;letter-spacing:.06em}
 .nav-cta:hover{background:#000;text-decoration:none!important}
+/* WIN $500 — plain gold text link, no pill: CONTACT stays the only filled pill in the nav */
+.nav-win{color:var(--gold-ink)!important;font-weight:800;letter-spacing:.05em}
+.nav-win:hover{color:#eccd67!important;text-decoration:underline;text-underline-offset:4px}
 /* offerings dropdown */
 .nav-dd{position:relative}
 .nav-dd-btn{background:none;border:0;font-family:var(--sans);font-size:14px;font-weight:700;color:var(--paper-2);padding:10px 0;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
@@ -147,7 +150,13 @@ header{position:sticky;top:0;z-index:70;background:rgba(184,134,47,.94);backdrop
 @media(min-width:901px){.nav-dd:hover .nav-dd-panel,.nav-dd:focus-within .nav-dd-panel{display:block}}
 .nav-links .nav-dd-panel a{display:block;padding:11px 13px;border-radius:10px;text-decoration:none}
 .nav-links .nav-dd-panel a:hover{background:var(--gold-soft)}
-.nav-links .nav-dd-panel a.active{background:var(--gold-soft)}
+/* dropdown items are never "current page" — the router's .active lands on several
+   panel links at once (three share data-nav="work") and boxed them together as a group */
+.nav-links .nav-dd-panel a.active{background:transparent}
+/* no stray browser focus outline left on a panel link after a click;
+   keyboard focus gets the same soft wash as hover instead of an outline box */
+.nav-links .nav-dd-panel a:focus{outline:none}
+.nav-links .nav-dd-panel a:focus-visible{background:var(--gold-soft)}
 .nav-dd-panel .dd-t{display:block;font-size:14.5px;font-weight:800;color:var(--paper)}
 .nav-dd-panel .dd-d{display:block;font-size:12.5px;font-weight:500;color:var(--muted);margin-top:2px;line-height:1.45}
 @media(max-width:900px){
@@ -243,6 +252,8 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
   <div class="wrap nav">
     <a href="#/home" class="brand"><span class="brand-logo"><img src="asset-1.png" alt="Mind Your Biz logo — the gold print from the shirt in the hero photo" /></span><span class="brand-txt"><span class="m">Mind Your <i>Biz</i></span><span class="s">Ft. “THE BIZ”</span></span></a>
     <nav class="nav-links" id="menu" aria-label="Main">
+      <a href="#/home" data-nav="home">Home</a>
+      <a class="nav-win" href="https://muse.ai/s/submit-your-business-or-life-questions-xtxd73yt92xozf/1eEEv8v7Zn4iN7lTWMOUK5Zguz6JkfQUvTJEZQUdenY" target="_blank" rel="noopener">WIN $500</a>
       <div class="nav-dd" id="nav-dd">
         <button class="nav-dd-btn" id="dd-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="dd-panel">Offerings <span class="caret" aria-hidden="true">▾</span></button>
         <div class="nav-dd-panel" id="dd-panel" role="menu">
@@ -294,11 +305,14 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
             <div class="hero-summary-p"><span class="hero-summary-line line-fit"><a href="#/work" data-goto-offer="gtm">Launch your biz</a> — From idea to paying customers.</span><span class="hero-summary-line line-fit"><a href="#/work">Fix your biz</a> — Audit/advice/ideas from “THE BIZ”.</span><span class="hero-summary-line line-fit"><a href="#/work" data-goto-offer="deal">“Yes/no” the biz</a> — Help responding to a deal you have.</span><span class="hero-summary-line line-fit"><a href="#/book">Consult with “THE BIZ”</a> — Premium 1-on-1 guidance.</span><span class="hero-summary-line line-fit"><a href="#/partner">Partner with “THE BIZ”</a> — Get in front of 450K+.</span><span class="hero-summary-line line-fit line-book"><a href="#/book" data-segment="booking">Book “THE BIZ”</a> — For panels, stages, events &amp; media.</span><span class="hero-summary-line line-fit"><a href="#/shop">Study “THE BIZ”</a> — Learn from lessons &amp; stories.</span></div>
           </div>
         </div>
-        <figure class="hero-reel">
-          <div class="reel-frame">
-            <video autoplay muted loop controls preload="auto" playsinline poster="asset-2.jpg" aria-label="“THE BIZ” sizzle reel"><source src="asset-3.mp4" type="video/mp4" /></video>
-          </div>
-        </figure>
+        <div class="hero-side">
+          <a class="bite3d win-bar" href="https://muse.ai/s/submit-your-business-or-life-questions-xtxd73yt92xozf/1eEEv8v7Zn4iN7lTWMOUK5Zguz6JkfQUvTJEZQUdenY" target="_blank" rel="noopener" aria-label="Win $500 — submit your business or life question"><span class="bev"><span class="face"><span class="bite-main"><h3>WIN $500</h3><p>Submit your business or life question.</p></span><span class="go"><span>Ask “THE BIZ”</span><i aria-hidden="true">→</i></span></span></span></a>
+          <figure class="hero-reel">
+            <div class="reel-frame">
+              <video autoplay muted loop controls preload="auto" playsinline poster="asset-2.jpg" aria-label="“THE BIZ” sizzle reel"><source src="asset-3.mp4" type="video/mp4" /></video>
+            </div>
+          </figure>
+        </div>
       </div>
       <div class="wrap stats" aria-label="Track record">
         <div class="stats-row">
@@ -350,7 +364,7 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
       <div class="sec-head">
         <p class="kicker">The shop · E-books by “THE BIZ”</p>
         <h2>Study <em>“THE BIZ”</em></h2>
-        <p class="lead">Four e-books — one for each kind of biz. Book 1 is free; the rest are $19.99 each. Every book also comes as an audiobook.</p>
+        <p class="lead">Four e-books — one for each kind of biz. Book 1 is free; the rest are $9.99 each. Every book also comes as an audiobook.</p>
       </div>
       <div class="books-grid">
         <article class="book-card">
@@ -365,24 +379,24 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
           <h3>Patent to Profit</h3>
           <p class="book-for">For founders and inventors — turn the idea you keep ignoring into a real, selling product, from patent to profit.</p>
           <p class="book-meta">36 pages · E-book + audiobook</p>
-          <div class="book-foot"><span class="book-price">$19.99</span><a class="btn btn-sm" href="mailto:thebiz@mindyourbiz.biz?subject=Book%20request%20%E2%80%94%20Patent%20to%20Profit%20($19.99)">Request it</a></div>
+          <div class="book-foot"><span class="book-price">$9.99</span><a class="btn btn-sm" href="mailto:thebiz@mindyourbiz.biz?subject=Book%20request%20%E2%80%94%20Patent%20to%20Profit%20($9.99)">Request it</a></div>
         </article>
         <article class="book-card">
           <p class="book-tag">Book 3 · Real estate</p>
           <h3>The Deal Scorecard</h3>
           <p class="book-for">For real estate investors — score any deal before you sign: the numbers, the downside, and the sideways moves to spot early.</p>
           <p class="book-meta">16 pages · E-book + audiobook</p>
-          <div class="book-foot"><span class="book-price">$19.99</span><a class="btn btn-sm" href="mailto:thebiz@mindyourbiz.biz?subject=Book%20request%20%E2%80%94%20The%20Deal%20Scorecard%20($19.99)">Request it</a></div>
+          <div class="book-foot"><span class="book-price">$9.99</span><a class="btn btn-sm" href="mailto:thebiz@mindyourbiz.biz?subject=Book%20request%20%E2%80%94%20The%20Deal%20Scorecard%20($9.99)">Request it</a></div>
         </article>
         <article class="book-card">
           <p class="book-tag">Book 4 · Established $1M–$10M</p>
           <h3>Success Without BS: The Turnaround Audit</h3>
           <p class="book-for">For established businesses doing $1M–$10M — the straight-talk audit that finds what’s really leaking, and the order to fix it in.</p>
           <p class="book-meta">22 pages · E-book + audiobook</p>
-          <div class="book-foot"><span class="book-price">$19.99</span><a class="btn btn-sm" href="mailto:thebiz@mindyourbiz.biz?subject=Book%20request%20%E2%80%94%20Success%20Without%20BS%3A%20The%20Turnaround%20Audit%20($19.99)">Request it</a></div>
+          <div class="book-foot"><span class="book-price">$9.99</span><a class="btn btn-sm" href="mailto:thebiz@mindyourbiz.biz?subject=Book%20request%20%E2%80%94%20Success%20Without%20BS%3A%20The%20Turnaround%20Audit%20($9.99)">Request it</a></div>
         </article>
       </div>
-      <p class="books-note">“Request it” opens an email to “THE BIZ” at thebiz@mindyourbiz.biz — your book comes back by email. Book 1 is free; Books 2–4 are $19.99 each, confirmed in writing before anything is charged.</p>
+      <p class="books-note">“Request it” opens an email to “THE BIZ” at thebiz@mindyourbiz.biz — your book comes back by email. Book 1 is free; Books 2–4 are $9.99 each, confirmed in writing before anything is charged.</p>
     </div>
   </section>
 <style>
@@ -633,7 +647,9 @@ footer{background:radial-gradient(900px 340px at 12% -10%,rgba(220,180,74,.16),t
 /* sizzle reel — hosted on the site, plays in the browser */
 .reel-wrap{padding-bottom:clamp(48px,5vw,68px)}
 /* swapped hero: reel sits in the portrait's column, portrait sits where the reel was */
-.hero-reel{position:relative;justify-self:stretch;width:100%}
+.hero-reel{position:relative;justify-self:stretch;width:100%;margin:0}
+/* right hero column: WIN $500 gold bar stacked above the reel, video sits below it */
+.hero-side{display:flex;flex-direction:column;gap:clamp(18px,2vw,26px);width:100%;min-width:0}
 .hero-reel .reel-frame{box-shadow:var(--shadow)}
 .hero-reel figcaption{margin-top:16px;text-align:center;font-size:12.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-b)}
 /* homepage reel — about 60% bigger, pulled further left on wide screens */
@@ -642,10 +658,10 @@ footer{background:radial-gradient(900px 340px at 12% -10%,rgba(220,180,74,.16),t
   .hero-grid{grid-template-columns:minmax(600px,.95fr) 1fr;gap:clamp(36px,4vw,56px)}
 }
 /* reel pulled further left — about an inch on wide screens, a touch less below that */
-@media(min-width:901px){.hero-reel{transform:translateX(-24px)}}
+@media(min-width:901px){.hero-side{transform:translateX(-24px)}}
 @media(min-width:1101px){
   .hero-grid{grid-template-columns:minmax(560px,1fr) .85fr;gap:clamp(28px,3vw,44px)}
-  .hero-reel{transform:translateX(-20px)}
+  .hero-side{transform:translateX(-20px)}
 }
 .portrait-wrap{padding-bottom:clamp(48px,5vw,68px)}
 .portrait-wrap .portrait .ring{margin-inline:auto}
@@ -783,6 +799,15 @@ footer::after{content:"";position:absolute;inset:0;background:linear-gradient(10
 @media(max-width:640px){
   .bite3d .face{flex-direction:column;align-items:flex-start;gap:12px;padding:24px 28px 22px}
   .bite3d .go{flex-direction:row;align-items:center;gap:12px;text-align:left}
+}
+/* WIN $500 bar in the hero — same cast-gold ingot, sized for the reel column */
+.bite3d.win-bar .face{padding:24px 36px 22px 38px;gap:16px}
+.bite3d.win-bar h3{font-size:clamp(27px,2.7vw,36px);font-weight:800;letter-spacing:.01em;margin:0 0 4px}
+.bite3d.win-bar p{font-size:15px}
+.bite3d.win-bar .go i{font-size:28px}
+@media(max-width:640px){
+  .bite3d.win-bar .face{padding:20px 26px 18px}
+  .bite3d.win-bar h3{font-size:clamp(25px,7vw,30px)}
 }
 /* hero offering summary — the six ways in, each offering on its own single line (no wrapping) in the home page top section */
 .hero-summary{margin-top:28px;max-width:none}
@@ -1074,7 +1099,7 @@ header{padding-top:env(safe-area-inset-top,0px)}
   .hero-lines span{white-space:normal}
   .hero-sub{font-size:15.5px}
   .hero-grid{padding-top:34px;gap:30px}
-  .hero-reel{transform:none}
+  .hero-side{transform:none}
   .hero-ctas .btn{width:100%}
   /* stats stay one compact row, sized to the screen */
   .stats-row{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -1193,13 +1218,22 @@ function route(){
   if(ALIAS[h])h=ALIAS[h];
   if(VIEWS.indexOf(h)<0)h='home';
   document.querySelectorAll('.view').forEach(function(v){v.classList.toggle('active',v.getAttribute('data-view')===h);});
-  document.querySelectorAll('[data-nav]').forEach(function(a){a.classList.toggle('active',a.getAttribute('data-nav')===h);});
+  /* exactly ONE active state: dropdown items never light up (several share a
+     data-nav, so marking them grouped them together) — the Offerings button
+     carries the state for its pages instead. The Book page is represented by
+     CONTACT, its top-level link, so 'book' stays off the button's list. */
+  document.querySelectorAll('[data-nav]').forEach(function(a){
+    if(a.closest&&a.closest('.nav-dd-panel')){a.classList.remove('active');return;}
+    /* 'shop' lives on the home page (h falls back to 'home') but is reached
+       via the Offerings dropdown — suppress Home's active state there so the
+       Offerings button is the single active state on that route. */
+    a.classList.toggle('active',a.getAttribute('data-nav')===h&&raw!=='shop');
+  });
   var db=document.getElementById('dd-btn');
-  if(db)db.classList.toggle('active',['scorecard','work','partner','book'].indexOf(h)>=0);
+  if(db)db.classList.toggle('active',['scorecard','work','partner'].indexOf(h)>=0||raw==='shop');
   window.scrollTo(0,0);
   /* SHOP lives at the bottom of the home page — land there, fully in view */
   if(raw==='shop'){
-    document.querySelectorAll('[data-nav="shop"]').forEach(function(a){a.classList.add('active');});
     setTimeout(function(){var el=document.getElementById('shop');if(el)el.scrollIntoView({block:'start'});},80);
   }
 }
@@ -1207,15 +1241,16 @@ window.addEventListener('hashchange',route);
 route();
 
 var burger=document.getElementById('burger'),menu=document.getElementById('menu');
-burger.addEventListener('click',function(){var o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o?'true':'false');});
-menu.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a')){menu.classList.remove('open');burger.setAttribute('aria-expanded','false');}});
+function setBurger(o){burger.setAttribute('aria-expanded',o?'true':'false');burger.setAttribute('aria-label',o?'Close menu':'Open menu');}
+burger.addEventListener('click',function(){setBurger(menu.classList.toggle('open'));});
+menu.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a')){menu.classList.remove('open');setBurger(false);}});
 
 /* offerings dropdown — hover on desktop, tap to open, closes on pick / outside tap / Escape */
 var dd=document.getElementById('nav-dd'),ddBtn=document.getElementById('dd-btn');
 function closeDD(){if(dd)dd.classList.remove('open');if(ddBtn)ddBtn.setAttribute('aria-expanded','false');}
 if(ddBtn)ddBtn.addEventListener('click',function(e){e.stopPropagation();var o=dd.classList.toggle('open');ddBtn.setAttribute('aria-expanded',o?'true':'false');});
 document.addEventListener('click',function(e){if(dd&&!dd.contains(e.target))closeDD();});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')closeDD();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeDD();if(menu&&menu.classList.contains('open')){menu.classList.remove('open');setBurger(false);}}});
 if(dd)dd.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a'))closeDD();});
 
 /* subtle reveals */
@@ -1729,6 +1764,86 @@ header .nav-cta{min-height:50px;padding-top:12px!important;padding-bottom:12px!i
   .hero-summary{margin-top:28px}
   .hero-summary-line{padding:4px 0}
   .hero-grid{padding-bottom:34px}
+}
+</style>
+<style>
+/* ===== NAV CLEAN-UP — one active state, no stray outlines, no mid-width squeeze ===== */
+/* dropdown items never carry the current-page look (no colour shift, no underline,
+   no wash) — only the Offerings button shows it, so items never group together */
+.nav-links .nav-dd-panel a.active{color:inherit;text-decoration:none;background:transparent}
+/* a mouse or touch tap leaves no outline box on any header control;
+   keyboard focus gets one clean gold ring instead */
+header a:focus:not(:focus-visible),header button:focus:not(:focus-visible){outline:none}
+header a:focus-visible,header button:focus-visible{outline:2px solid var(--gold-ink);outline-offset:3px}
+.nav-links .nav-dd-panel a:focus-visible{outline:none;background:var(--gold-soft)}
+/* mid-width windows (small laptop / landscape tablet): the full-size brand plus
+   five 19px items at 44px gaps can overflow — tighten the row just in this band
+   so nothing squeezes, wraps or runs off the edge */
+@media(min-width:901px) and (max-width:1240px){
+  header .nav{gap:20px}
+  .brand{gap:14px}
+  .brand-logo img{height:56px}
+  header .brand .m{font-size:24px}
+  header .brand .s{font-size:11.5px}
+  .nav-links{gap:24px}
+  .nav-links a,header .nav-dd-btn{font-size:17px}
+  header .nav-cta{padding:13px 26px!important;font-size:16px;min-height:52px}
+}
+</style>
+<style>
+/* ===== WIN $500 — compact gold bar that hugs the text =====
+   Was stretching the full width of the hero / Podcast Host column (same
+   width as the video under it). Now shrink-wrapped: width fits its own
+   content, centred above the reel, with tight padding so the ingot
+   wraps closely around “WIN $500” instead of spanning the column. */
+.hero-side{align-items:center}
+.bite3d.win-bar{width:fit-content;max-width:100%;align-self:center;margin-inline:auto}
+.bite3d.win-bar .bev{padding:6px 7px 9px}
+.bite3d.win-bar .face{padding:13px 20px 12px 22px;gap:14px}
+.bite3d.win-bar .bite-main{flex:none}
+.bite3d.win-bar h3{font-size:27px;line-height:1;white-space:nowrap;margin:0 0 3px}
+.bite3d.win-bar p{font-size:13.5px;line-height:1.35;white-space:nowrap}
+.bite3d.win-bar .go{gap:0;flex:none}
+.bite3d.win-bar .go span{font-size:11px;letter-spacing:.07em;white-space:nowrap}
+.bite3d.win-bar .go i{font-size:20px;line-height:1;margin-top:1px}
+.hero-reel{width:100%}
+@media(max-width:640px){
+  .bite3d.win-bar .face{padding:11px 16px 10px 18px;gap:10px}
+  .bite3d.win-bar h3{font-size:24px}
+  .bite3d.win-bar p{font-size:12.5px;white-space:normal}
+  .bite3d.win-bar .go span{font-size:10.5px}
+  .bite3d.win-bar .go i{font-size:18px}
+}
+</style>
+<style>
+/* ===== ALL GOLD BARS — hover goes noticeably DARKER =====
+   Every .bite3d bar (WIN $500, Launch, Fix, “Yes/no”, Consult, Partner,
+   Book, Study) previously hovered BRIGHTER (brightness 1.05), barely
+   distinguishable from rest. Hover / keyboard-focus / tap now shifts
+   the whole ingot to a deeper, richer bronze-gold: darker face gradient,
+   darker bevel, and a brightness drop — an unmistakable tone change,
+   while black text stays fully readable on it. */
+.bite3d .bev{transition:filter .18s ease}
+.bite3d .face{transition:background .18s ease,box-shadow .18s ease}
+.bite3d:hover,.bite3d:focus-visible{filter:none}
+.bite3d:hover .bev,.bite3d:focus-visible .bev,.bite3d:active .bev{
+  filter:drop-shadow(0 18px 15px rgba(74,50,0,.50)) drop-shadow(0 4px 5px rgba(74,50,0,.34)) brightness(.79) saturate(1.14) contrast(1.04)
+}
+.bite3d:hover .face,.bite3d:focus-visible .face,.bite3d:active .face{
+  background:linear-gradient(178deg,#dfc05e 0%,#d3af45 16%,#bf982f 36%,#a67f24 58%,#8a6717 82%,#755410 100%);
+  box-shadow:inset 0 2px 0 rgba(255,255,246,.55),inset 0 -14px 22px rgba(52,32,0,.42),inset 14px 0 22px rgba(255,250,220,.18),inset -14px 0 22px rgba(52,32,0,.30)
+}
+@media(prefers-reduced-motion:reduce){.bite3d .bev,.bite3d .face{transition:none}}
+</style>
+<style>
+/* ===== HERO VIDEO — lowered, more space above it =====
+   The Podcast Host sizzle reel sits lower in the right hero column:
+   extra clear space opens up above the video (on top of the existing
+   gap under the WIN $500 bar). The WIN $500 bar itself is untouched —
+   same size, same position, same styling. */
+.hero-reel{margin-top:clamp(30px,3.6vw,52px)}
+@media(max-width:640px){
+  .hero-reel{margin-top:26px}
 }
 </style>
 </body>
