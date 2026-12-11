@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
+<title id="t">AI picking who gets the sale</title>
+<desc id="d">An AI chat bubble shining a spotlight on one bright gold store, picked for the sale while two other stores sit dim.</desc>
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#f0c65e"/><stop offset=".55" stop-color="#e6b845"/><stop offset="1" stop-color="#b8862f"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="560" fill="#0b0b0a"/>
+<!-- spotlight -->
+<polygon points="600,150 400,520 800,520" fill="#e6b845" fill-opacity=".16"/>
+<!-- AI chat bubble -->
+<rect x="418" y="34" width="364" height="124" rx="62" fill="url(#gold)"/>
+<polygon points="560,150 640,150 600,214" fill="#e6b845"/>
+<text x="600" y="122" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="900" letter-spacing="6" fill="#141310">AI</text>
+<!-- dim store left -->
+<g opacity=".55">
+<rect x="96" y="348" width="252" height="164" fill="#23211c" stroke="#7a6f55" stroke-width="5"/>
+<path d="M82 348 L120 288 L324 288 L362 348 Z" fill="#2e2a21" stroke="#7a6f55" stroke-width="5"/>
+<rect x="132" y="392" width="72" height="72" fill="#141310" stroke="#7a6f55" stroke-width="4"/>
+<rect x="240" y="392" width="72" height="120" fill="#141310" stroke="#7a6f55" stroke-width="4"/>
+</g>
+<!-- dim store right -->
+<g opacity=".55">
+<rect x="852" y="348" width="252" height="164" fill="#23211c" stroke="#7a6f55" stroke-width="5"/>
+<path d="M838 348 L876 288 L1080 288 L1118 348 Z" fill="#2e2a21" stroke="#7a6f55" stroke-width="5"/>
+<rect x="888" y="392" width="72" height="72" fill="#141310" stroke="#7a6f55" stroke-width="4"/>
+<rect x="996" y="392" width="72" height="120" fill="#141310" stroke="#7a6f55" stroke-width="4"/>
+</g>
+<!-- picked gold store -->
+<rect x="452" y="330" width="296" height="182" fill="#f4f1ea"/>
+<path d="M432 330 L478 252 L722 252 L768 330 Z" fill="url(#gold)"/>
+<g fill="#141310">
+<circle cx="478" cy="330" r="24"/><circle cx="546" cy="330" r="24"/><circle cx="614" cy="330" r="24"/><circle cx="682" cy="330" r="24"/>
+</g>
+<rect x="492" y="382" width="92" height="92" fill="#141310"/>
+<rect x="616" y="382" width="92" height="130" fill="#141310"/>
+<circle cx="690" cy="448" r="7" fill="#e6b845"/>
+<!-- shopping bag in the window -->
+<g>
+<path d="M512 416 L564 416 L572 462 L504 462 Z" fill="#e6b845"/>
+<path d="M524 416 C524 396 552 396 552 416" fill="none" stroke="#e6b845" stroke-width="8"/>
+</g>
+<!-- big picked check -->
+<circle cx="600" cy="206" r="46" fill="#141310" stroke="#e6b845" stroke-width="7"/>
+<polyline points="574,207 594,228 630,184" fill="none" stroke="#e6b845" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- sparkles -->
+<g fill="#e6b845">
+<path d="M398 238 L410 272 L444 284 L410 296 L398 330 L386 296 L352 284 L386 272 Z"/>
+<path d="M802 238 L814 272 L848 284 L814 296 L802 330 L790 296 L756 284 L790 272 Z"/>
+<path d="M758 150 L766 174 L790 182 L766 190 L758 214 L750 190 L726 182 L750 174 Z"/>
+</g>
+<rect x="70" y="512" width="1060" height="6" rx="3" fill="#e6b845" fill-opacity=".55"/>
+</svg>

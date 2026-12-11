@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
+<title id="t">AI taking a job</title>
+<desc id="d">A robot sitting in an office chair at a desk, typing at a computer, with a packed cardboard box beside the desk.</desc>
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#f0c65e"/><stop offset=".55" stop-color="#e6b845"/><stop offset="1" stop-color="#b8862f"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="560" fill="#0b0b0a"/>
+<circle cx="128" cy="96" r="120" fill="none" stroke="#e6b845" stroke-opacity=".2" stroke-width="3"/>
+<!-- clock -->
+<circle cx="1042" cy="112" r="62" fill="#141310" stroke="#e6b845" stroke-width="7"/>
+<polyline points="1042,112 1042,74 1072,128" fill="none" stroke="#f4f1ea" stroke-width="9" stroke-linecap="round"/>
+<!-- office chair behind robot -->
+<rect x="238" y="168" width="150" height="232" rx="52" fill="#26241f" stroke="#7a6f55" stroke-width="5"/>
+<rect x="268" y="414" width="190" height="34" rx="17" fill="#26241f" stroke="#7a6f55" stroke-width="5"/>
+<rect x="352" y="448" width="18" height="52" fill="#7a6f55"/>
+<line x1="296" y1="506" x2="426" y2="506" stroke="#7a6f55" stroke-width="12" stroke-linecap="round"/>
+<circle cx="292" cy="514" r="13" fill="#7a6f55"/><circle cx="430" cy="514" r="13" fill="#7a6f55"/>
+<!-- robot -->
+<line x1="400" y1="118" x2="400" y2="70" stroke="#e6b845" stroke-width="10" stroke-linecap="round"/>
+<circle cx="400" cy="58" r="17" fill="url(#gold)"/>
+<rect x="308" y="118" width="184" height="148" rx="54" fill="#f4f1ea"/>
+<rect x="288" y="168" width="24" height="54" rx="12" fill="#e6b845"/>
+<rect x="488" y="168" width="24" height="54" rx="12" fill="#e6b845"/>
+<circle cx="362" cy="182" r="17" fill="#141310"/>
+<circle cx="438" cy="182" r="17" fill="#141310"/>
+<circle cx="368" cy="176" r="5" fill="#e6b845"/>
+<circle cx="444" cy="176" r="5" fill="#e6b845"/>
+<rect x="362" y="222" width="76" height="12" rx="6" fill="#141310"/>
+<path d="M322 292 L478 292 L506 424 L294 424 Z" fill="url(#gold)"/>
+<text x="400" y="380" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="900" letter-spacing="4" fill="#141310">AI</text>
+<!-- robot arm to keyboard -->
+<polyline points="486,330 586,386 652,392" fill="none" stroke="#e6b845" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="660" cy="392" r="22" fill="#f4f1ea"/>
+<!-- desk -->
+<rect x="470" y="404" width="520" height="30" rx="8" fill="#f4f1ea"/>
+<rect x="510" y="434" width="24" height="82" fill="#7a6f55"/>
+<rect x="926" y="434" width="24" height="82" fill="#7a6f55"/>
+<rect x="606" y="440" width="248" height="46" rx="10" fill="#141310" stroke="#e6b845" stroke-width="4"/>
+<text x="730" y="472" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="900" letter-spacing="3" fill="#e6b845">YOUR DESK</text>
+<!-- computer -->
+<rect x="636" y="196" width="292" height="190" rx="18" fill="#141310" stroke="#e6b845" stroke-width="8"/>
+<g fill="#e6b845">
+<rect x="672" y="236" width="150" height="20" rx="10"/>
+<rect x="672" y="276" width="220" height="20" rx="10" fill-opacity=".65"/>
+<rect x="672" y="316" width="184" height="20" rx="10" fill-opacity=".4"/>
+</g>
+<rect x="758" y="386" width="48" height="20" fill="#7a6f55"/>
+<rect x="622" y="388" width="150" height="16" rx="8" fill="#26241f" stroke="#7a6f55" stroke-width="3"/>
+<!-- packed box -->
+<g>
+<rect x="1006" y="404" width="150" height="112" fill="#b8862f"/>
+<path d="M1006 404 L1081 404 L1081 516" fill="none" stroke="#141310" stroke-width="6"/>
+<rect x="1006" y="404" width="150" height="26" fill="#8f6a24"/>
+<path d="M1032 404 C1024 368 1052 352 1064 378 C1076 352 1104 368 1096 404" fill="none" stroke="#7fae5a" stroke-width="10" stroke-linecap="round"/>
+<rect x="1044" y="378" width="40" height="30" rx="6" fill="#e6b845"/>
+</g>
+<rect x="70" y="528" width="1060" height="6" rx="3" fill="#e6b845" fill-opacity=".55"/>
+</svg>
