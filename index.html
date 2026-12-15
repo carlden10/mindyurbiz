@@ -407,7 +407,7 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
       <div class="wrap hero-grid">
         <div>
           <div class="hero-top"><span class="tagline"><span>Consultant</span><i aria-hidden="true">·</i><span>Speaker</span><i aria-hidden="true">·</i><span>Coach</span><i aria-hidden="true">·</i><span>Podcast&nbsp;Host</span></span></div>
-          <h1 class="hero-lines"><span>Boost your biz</span><br><span>with <span class="biz-invert">“THE BIZ”</span></span></h1>
+          <h1 class="hero-lines"><span class="hero-regular">Boost your biz with</span><span class="biz-invert">“THE BIZ”</span></h1>
           <p class="hero-sub"><span class="hero-sub-line">Consulting, speaking and brand partnerships.</span><span class="hero-sub-line">From the producer of <b>$50M+ in revenue</b>.</span></p>
           <div class="hero-summary">
             <p class="kicker">Browse the site.... or pick one bite</p>
@@ -2634,6 +2634,19 @@ legend{font-size:18px}
   .bite3d-grid .bite3d .face{padding:11px 5cqw 9px}
   .bite3d.win-bar p{font-size:clamp(14px,4.4vw,16px)}
 }
+/* GOLD BARS — CENTER ALL TEXT (CC 2026-12-15) */
+.bite3d .face{align-items:center!important;text-align:center}
+.bite3d .bite-main{width:100%;text-align:center;margin-inline:auto}
+.bite3d h3,.bite3d h2,.bite3d p{text-align:center;margin-left:auto;margin-right:auto}
+.bite3d .go{justify-content:center;text-align:center;margin-left:auto;margin-right:auto}
+.bite3d-grid .bite3d .face{align-items:center;text-align:center}
+.bite3d-grid .bite3d .go{justify-content:center;text-align:center}
+
+/* HERO — regular line stacked over THE BIZ box, widths matched (CC 2026-12-15) */
+.hero h1.hero-lines{container-type:inline-size;display:flex;flex-direction:column;align-items:stretch;width:100%;max-width:640px;gap:.14em;margin-top:10px;line-height:1}
+.hero h1 .hero-regular{display:block;white-space:nowrap;text-align:center;color:#141310;font-size:10.55cqw;font-weight:800;letter-spacing:-.025em;line-height:1.02}
+.hero h1 .biz-invert{display:block;width:100%;box-sizing:border-box;text-align:center;white-space:nowrap;background:#141310;color:#dcb44a;font-size:17.2cqw;font-weight:800;letter-spacing:-.015em;line-height:1.08;padding:.16em .18em .18em;margin:0}
+@media(max-width:640px){.hero h1.hero-lines{max-width:100%}.hero h1 .hero-regular{font-size:10.55cqw}.hero h1 .biz-invert{font-size:17.2cqw}}
 </style>
 <style>
 /* ===== WIN $500 submission page (#/win500) — brought onto this site from
