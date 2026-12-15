@@ -2613,6 +2613,29 @@ legend{font-size:18px}
 }
 </style>
 <style>
+/* ===== GOLD BARS — UNIFORM SIZE, ONE LINE EACH =====
+   Every offering bar is exactly the same width and height (equal grid
+   columns + equal rows, stretched full height). Title, subtitle and meta
+   label each stay on ONE line: type scales with the bar's own width
+   (container units), as large as the longest title allows, with clear
+   gold breathing room on both sides — no letter touches an edge. */
+.bite3d-grid{grid-auto-rows:1fr}
+.bite3d-grid .bite3d{height:100%;container-type:inline-size}
+.bite3d-grid .bite3d .bev{height:100%;padding:6px 2cqw 8px}
+.bite3d-grid .bite3d .face{height:100%;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;padding:12px 5cqw 10px}
+.bite3d-grid .bite-main{max-width:100%}
+.bite3d-grid .bite3d h3{white-space:nowrap;font-size:min(7.75cqw,42px);line-height:1.05;letter-spacing:-.025em}
+.bite3d-grid .bite3d p{white-space:nowrap;font-size:min(19.5px,5cqw);line-height:1.25}
+.bite3d-grid .bite3d .go{flex-direction:row;align-items:center;gap:10px;text-align:left;margin-top:2px;padding-top:2px;max-width:100%}
+.bite3d-grid .bite3d .go span{white-space:nowrap;font-size:min(17.5px,4.3cqw)}
+.bite3d-grid .bite3d .go i{font-size:min(38px,7cqw);line-height:.85}
+.bite3d.win-bar p{white-space:nowrap}
+@media(max-width:640px){
+  .bite3d-grid .bite3d .face{padding:11px 5cqw 9px}
+  .bite3d.win-bar p{font-size:clamp(14px,4.4vw,16px)}
+}
+</style>
+<style>
 /* ===== WIN $500 submission page (#/win500) — brought onto this site from
    the standalone page; same hero, studio, Step 1-2-3 flow and Drive upload.
    Everything scoped under .win500-view so nothing leaks into other pages. */
