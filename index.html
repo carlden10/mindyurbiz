@@ -376,6 +376,7 @@ details.more .more-body{padding-top:12px;font-size:15px;color:var(--muted);font-
       </div>
       <a href="#/about" data-nav="about">About</a>
       <a href="#/blog" data-nav="blog">Blog</a>
+      <a class="nav-win" href="#/correspondents" data-nav="correspondents" style="background:#e6b845;color:#171106!important;padding:9px 18px!important;border-radius:999px">JOIN</a>
       <a class="nav-win" href="#/win500" data-nav="win500">WIN $500</a>
       <a class="nav-cta" href="#/book" data-nav="book">CONTACT</a>
     </nav>
@@ -1561,13 +1562,56 @@ footer::after{content:"";position:absolute;inset:0;background:linear-gradient(10
   });
 })();
 </script>
+  <section class="view corr-view" data-view="correspondents" aria-label="Become a Correspondent">
+    <style>
+    .corr-view{background:#0a0a09;color:#f4f1ea;font-family:"Libre Franklin",system-ui,sans-serif}
+    .corr-wrap{max-width:1100px;margin:0 auto;padding:64px 24px 84px}
+    .corr-kicker{color:#e6b845;font-weight:900;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+    .corr-h1{font-size:clamp(2.8rem,7vw,5.2rem);line-height:1.02;font-weight:900;margin:14px 0 20px;letter-spacing:-.02em}
+    .corr-h1 span{color:#e6b845}
+    .corr-lede{font-size:clamp(1.15rem,2.4vw,1.45rem);line-height:1.55;font-weight:700;color:#f0eadb;max-width:760px}
+    .corr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:42px 0}
+    .corr-card{border:1px solid #3a352a;border-radius:20px;padding:26px;background:linear-gradient(160deg,#171410,#0d0d0c)}
+    .corr-card b{display:block;color:#e6b845;font-size:2rem;margin-bottom:10px}
+    .corr-card h3{margin:0 0 8px;font-size:1.3rem}
+    .corr-card p{margin:0;line-height:1.55;color:#ddd6c4;font-weight:600}
+    .corr-apply{border:2px solid #b8862f;border-radius:24px;padding:34px;background:#12100c}
+    .corr-apply h2{margin:0 0 14px;font-size:clamp(1.8rem,4vw,2.6rem)}
+    .corr-apply ol{line-height:1.7;font-size:1.12rem;font-weight:700;color:#f0eadb;padding-left:24px}
+    .corr-btn{display:inline-flex;margin-top:18px;background:#e6b845;color:#171106;font-weight:900;font-size:1.15rem;padding:16px 30px;border-radius:999px;text-decoration:none}
+    .corr-btn:hover{background:#f0c65e}
+    .corr-note{margin-top:18px;color:#cbc3a6;font-weight:700;line-height:1.55}
+    @media(max-width:820px){.corr-grid{grid-template-columns:1fr}.corr-wrap{padding:44px 20px 64px}.corr-apply{padding:26px 22px}.corr-btn{width:100%;justify-content:center}}
+    </style>
+    <div class="corr-wrap">
+      <p class="corr-kicker">Mind Your Biz · New York City</p>
+      <h1 class="corr-h1">Become a<br><span>Correspondent</span></h1>
+      <p class="corr-lede">Want on-camera exposure in front of a real audience? Evan The Biz — self-made New York serial entrepreneur, host of Mind Your Biz, <strong>450K+ on Instagram @evanthebiz</strong> — is recruiting correspondents to interview strangers about business and life advice.</p>
+      <div class="corr-grid">
+        <div class="corr-card"><b>🎤</b><h3>Interview strangers</h3><p>Stop real people in public and ask sharp, funny, human questions about business and life.</p></div>
+        <div class="corr-card"><b>📸</b><h3>Get published</h3><p>Your clips, name, and handle credited across Evan’s platforms — built for your reel.</p></div>
+        <div class="corr-card"><b>🚀</b><h3>Build your audience</h3><p>Perfect for journalism/media students, early-career reporters, creators, and podcasters.</p></div>
+      </div>
+      <div class="corr-apply">
+        <h2>Apply now</h2>
+        <ol>
+          <li>A 30–60 second on-camera intro or reel link</li>
+          <li>Neighborhoods you can shoot in</li>
+          <li>Your social handles</li>
+          <li>One question you’d ask a stranger</li>
+        </ol>
+        <a class="corr-btn" href="mailto:thebiz@mindyourbiz.biz?subject=Correspondent%20Application%20—%20Mind%20Your%20Biz&amp;body=Name%3A%0AIntro%2Freel%20link%3A%0ANeighborhoods%20I%20can%20shoot%20in%3A%0ASocial%20handles%3A%0AOne%20question%20I%27d%20ask%20a%20stranger%3A">Apply — thebiz@mindyourbiz.biz</a>
+        <p class="corr-note">Unpaid / exposure-only to start — credit, clips, and exposure to Evan’s following. No pay promised. Strong fits may become recurring correspondents.</p>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer id="contact">
   <div class="wrap">
     <p class="foot-huge">Mind Your <i>Biz</i></p>
     <div class="foot-cols">
-      <div><h3>Explore</h3><a href="#/scorecard">Score My Biz — Biz Check</a><a href="#/launch">Launch your biz</a><a href="#/work">Fix your biz</a><a href="#/yesno">“Yes/no” the biz</a><a href="#/book">Consult with “THE BIZ”</a><a href="#/partner">Partner with “THE BIZ”</a><a href="#/booking">Book “THE BIZ”</a><a href="#/shop">Study “THE BIZ”</a><a href="#/win500">Submit your questions — win up to $500</a><a href="#/about">About</a></div>
+      <div><h3>Explore</h3><a href="#/scorecard">Score My Biz — Biz Check</a><a href="#/launch">Launch your biz</a><a href="#/work">Fix your biz</a><a href="#/yesno">“Yes/no” the biz</a><a href="#/book">Consult with “THE BIZ”</a><a href="#/partner">Partner with “THE BIZ”</a><a href="#/booking">Book “THE BIZ”</a><a href="#/shop">Study “THE BIZ”</a><a href="#/win500">Submit your questions — win up to $500</a><a href="#/correspondents">JOIN — Become a Correspondent</a><a href="#/about">About</a></div>
       <div class="foot-links"><h3>Links</h3><a href="https://instagram.com/evanthebiz" target="_blank" rel="noopener">Instagram — “THE BIZ”</a><a href="https://www.linkedin.com/in/evanthebiz/" target="_blank" rel="noopener">LinkedIn — “THE BIZ”</a><a href="https://open.spotify.com/show/27Ph3D6W7KRR07Gb6TR6Oi" target="_blank" rel="noopener">Spotify — “Mind Your Biz”</a></div>
     </div>
     <div class="foot-row"><span>© <span id="yr">2026</span> Mind Your Biz · “Success Without BS”</span><span>mindyourbiz.biz</span></div>
@@ -1727,7 +1771,7 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(setStick);
 function stickPx(){var v=parseInt(getComputedStyle(document.documentElement).getPropertyValue('--stick'),10);return isNaN(v)?96:v;}
 
 /* --- page router: one page at a time, always landed at the top, fully in view --- */
-var VIEWS=['home','scorecard','launch','work','yesno','book','booking','partner','about','blog','win500'];
+var VIEWS=['home','scorecard','launch','work','yesno','book','booking','partner','about','blog','win500','correspondents'];
 var ALIAS={apply:'book',story:'about',top:'home',win:'win500',submit:'win500',ask:'win500'};
 function route(){
   var raw=(location.hash||'').replace(/^#\/?/,'').split('/')[0].split('?')[0];
@@ -1751,7 +1795,7 @@ function route(){
   /* HOME hides while you're on the home view — the brand mark already leads home */
   var hl=document.querySelector('.nav-links>a[data-nav="home"]');
   if(hl)hl.style.display=(h==='home')?'none':'';
-  document.title=(h==='win500')?'WIN $500 — Submit your business or life questions | Mind Your Biz':(h==='blog')?'Money tips, without the BS | Mind Your Biz':'Fix Your Biz with THE BIZ | Business Consultant, Speaker & Podcast Host';
+  document.title=(h==='correspondents')?'JOIN — Become a Correspondent | Mind Your Biz':(h==='win500')?'WIN $500 — Submit your business or life questions | Mind Your Biz':(h==='blog')?'Money tips, without the BS | Mind Your Biz':'Fix Your Biz with THE BIZ | Business Consultant, Speaker & Podcast Host';
   window.scrollTo(0,0);
   /* SHOP lives at the bottom of the home page — land there, fully in view */
   if(raw==='shop'){
